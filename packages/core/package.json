@@ -1,0 +1,20 @@
+{
+  "name": "@sc2-ai-coach/core",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./agent": "./src/agent/coach-agent.ts",
+    "./tools/replay": "./src/tools/replay/tool.ts"
+  },
+  "scripts": {
+    "parse": "bun run src/tools/replay/index.ts",
+    "test:agent": "bun run test/agent-smoke.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@replaysremastered/sc2readerjs": "^0.1.9",
+    "openai": "^6.48.0"
+  }
+}

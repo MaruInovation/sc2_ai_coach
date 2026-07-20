@@ -1,0 +1,15 @@
+{
+  "name": "@sc2-ai-coach/web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch run src/index.ts",
+    "test:history": "bun run test/history-reuse.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@sc2-ai-coach/core": "workspace:*"
+  }
+}

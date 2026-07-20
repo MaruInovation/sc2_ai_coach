@@ -1,0 +1,7 @@
+[mcp_servers.sc2-replay]
+command = "bun"
+args = ["run", "src/replay-mcp.ts"]
+cwd = "D:/lq/sc2_ai_coach/packages/codex"
+required = true
+startup_timeout_sec = 20
+tool_timeout_sec = 300

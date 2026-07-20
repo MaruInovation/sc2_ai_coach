@@ -1,0 +1,15 @@
+{
+  "name": "@sc2-ai-coach/codex",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "mcp": "bun run src/replay-mcp.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.0.0-beta.4",
+    "@sc2-ai-coach/core": "workspace:*",
+    "zod": "^4.4.3"
+  }
+}

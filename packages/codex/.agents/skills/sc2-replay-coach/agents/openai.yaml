@@ -1,0 +1,4 @@
+interface:
+  display_name: "SC2 Replay Coach"
+  short_description: "使用 Core 智能体规范分析 SC2 Replay"
+  default_prompt: "使用 $sc2-replay-coach 分析 replay/ 中最新且尚未完成复盘的录像，并生成两份 Markdown 文档。"
