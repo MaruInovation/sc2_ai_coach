@@ -13,6 +13,8 @@
 
 当前版本手册：[`version/星际争霸2_5.0.16b_三族单位建筑资料手册.md`](version/星际争霸2_5.0.16b_三族单位建筑资料手册.md)。
 
+当前高玩索引：[`high-level/README.md`](high-level/README.md)。Life 虫族 Replay 基线见 [`high-level/life/zerg-build-families.md`](high-level/life/zerg-build-families.md)，样本索引与命名见 [`high-level/life/replay/README.md`](high-level/life/replay/README.md)。
+
 ## 数据规则
 
 - Replay 报告回答“本局发生了什么”，优先级最高。

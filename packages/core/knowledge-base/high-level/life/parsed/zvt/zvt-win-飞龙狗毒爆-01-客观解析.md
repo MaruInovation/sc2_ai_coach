@@ -1,0 +1,1833 @@
+# 星际争霸 II Replay 报告
+
+- 文件：zvt-win-飞龙狗毒爆-01.SC2Replay
+- Replay ID：82bb9df60937049cabeb4f0f5e7e8d8f5f191847e806d90c69bffd333f12e030
+- 地图：Sanctuary III LE
+- 游戏类型：1v1
+- Replay 类型：multiplayer
+- 游戏版本：5.0.15.97579
+- Build：97579
+- 游戏时长：09:41
+- 游戏时间：2026/07/20 23:44:24（Asia/Shanghai）
+
+## 玩家
+
+| 队伍 | 玩家 | 种族 | 结果 | APM |
+| ---: | --- | --- | --- | ---: |
+| 1 | &lt;九九八十一&gt; 绫袖舞霓裳 | Terran | 失败 | 186 |
+| 2 | &lt;大李子军团&gt; clo | 异虫 | 胜利 | 275 |
+
+## 建造与生产序列
+
+> 时间表示玩家下达指令的时间，不是单位或建筑完成的时间。
+
+### &lt;九九八十一&gt; 绫袖舞霓裳（Terran）
+
+- `00:00` 训练 SCV
+- `00:10` 训练 SCV
+- `00:17` 训练 SCV
+- `00:28` 建造 SupplyDepot
+- `00:35` 训练 SCV
+- `00:47` 训练 SCV
+- `00:53` 建造 Barracks
+- `00:58` 训练 SCV
+- `01:05` 建造 Refinery
+- `01:10` 训练 SCV
+- `01:18` 训练 SCV
+- `01:18` 训练 SCV
+- `01:41` 升级为 OrbitalCommand
+- `01:48` 训练 Reaper
+- `01:59` 建造 CommandCenter
+- `02:07` 训练 SCV
+- `02:13` 建造 SupplyDepot
+- `02:17` 训练 Marine
+- `02:20` 训练 SCV
+- `02:30` 训练 SCV
+- `02:38` 建造 Factory
+- `02:42` 训练 Marine
+- `02:44` 训练 SCV
+- `02:59` 训练 SCV
+- `03:01` 建造 BarracksReactor
+- `03:07` 建造 CommandCenter
+- `03:09` 训练 SCV
+- `03:20` 升级为 OrbitalCommand
+- `03:25` 训练 SCV
+- `03:32` 建造 Starport
+- `03:35` 训练 SCV
+- `03:43` 训练 Hellion
+- `03:46` 训练 SCV
+- `03:48` 建造 BarracksTechLab
+- `03:50` 训练 SCV
+- `03:53` 建造 Refinery
+- `03:58` 训练 SCV
+- `04:00` 训练 SCV
+- `04:05` 训练 Hellion
+- `04:12` 训练 SCV
+- `04:20` 训练 Banshee
+- `04:20` 训练 Marine
+- `04:26` 升级为 OrbitalCommand
+- `04:31` 研究 CloakingField
+- `04:33` 训练 SCV
+- `04:34` 训练 SCV
+- `04:42` 训练 Hellion
+- `04:43` 建造 SupplyDepot
+- `04:44` 建造 BarracksTechLab
+- `04:48` 训练 SCV
+- `04:50` 训练 SCV
+- `05:00` 训练 SCV
+- `05:02` 训练 SCV
+- `05:06` 训练 SCV
+- `05:06` 训练 Hellion
+- `05:07` 训练 Banshee
+- `05:09` 训练 SCV
+- `05:11` 训练 Marine
+- `05:12` 研究 Stimpack
+- `05:14` 建造 SupplyDepot
+- `05:19` 训练 SCV
+- `05:24` 训练 SCV
+- `05:26` 建造 EngineeringBay
+- `05:28` 建造 Refinery
+- `05:33` 建造 Refinery
+- `05:33` 训练 SCV
+- `05:35` 训练 Marine
+- `05:41` 建造 SupplyDepot
+- `05:42` 训练 SCV
+- `05:43` 建造 FactoryReactor
+- `05:45` 建造 FactoryReactor
+- `05:46` 建造 Barracks
+- `05:48` 建造 Barracks
+- `05:50` 训练 SCV
+- `05:52` 建造 StarportReactor
+- `05:58` 训练 SCV
+- `05:59` 训练 Marine
+- `06:00` 升级 TerranInfantryWeapons1
+- `06:03` 建造 SupplyDepot
+- `06:04` 升级 TerranInfantryArmor1
+- `06:08` 训练 SCV
+- `06:11` 建造 Barracks
+- `06:13` 训练 SCV
+- `06:15` 训练 Marine
+- `06:17` 训练 SCV
+- `06:23` 训练 SCV
+- `06:24` 训练 SCV
+- `06:25` 建造 SupplyDepot
+- `06:27` 训练 Marine
+- `06:35` 训练 Marine
+- `06:37` 训练 SCV
+- `06:40` 训练 SCV
+- `06:42` 训练 Medivac
+- `06:43` 训练 SCV
+- `06:46` 训练 SCV
+- `06:47` 建造 SupplyDepot
+- `06:48` 建造 Refinery
+- `06:50` 训练 Marine
+- `06:55` 训练 SCV
+- `06:56` 训练 Marine
+- `06:58` 研究 CombatShield
+- `06:59` 训练 SCV
+- `07:03` 建造 Armory
+- `07:05` 建造 BarracksReactor
+- `07:08` 训练 SiegeTank
+- `07:15` 训练 Marine
+- `07:16` 训练 SCV
+- `07:17` 建造 MissileTurret
+- `07:20` 建造 MissileTurret
+- `07:21` 建造 MissileTurret
+- `07:24` 建造 Factory
+- `07:24` 训练 Marine
+- `07:26` 训练 Medivac
+- `07:35` 建造 CommandCenter
+- `07:36` 训练 Marine
+- `07:39` 建造 MissileTurret
+- `07:47` 建造 CommandCenter
+- `07:47` 训练 Marine
+- `07:49` 训练 SiegeTank
+- `07:51` 训练 Marine
+- `07:52` 建造 MissileTurret
+- `07:55` 训练 Marine
+- `08:00` 训练 Marine
+- `08:02` 训练 Marine
+- `08:07` 建造 SupplyDepot
+- `08:10` 升级 TerranInfantryWeapons2
+- `08:10` 升级 TerranInfantryArmor2
+- `08:18` 建造 FactoryReactor
+- `08:18` 建造 SupplyDepot
+- `08:19` 升级 VehicleWeapons1
+- `08:20` 建造 SupplyDepot
+- `08:21` 训练 Marine
+- `08:25` 训练 SCV
+- `08:42` 训练 Marine
+- `08:43` 训练 Marine
+- `08:44` 训练 Marine
+- `08:45` 训练 SCV
+- `08:49` 训练 SCV
+- `08:50` 训练 Marine
+- `08:51` 训练 SiegeTank
+- `08:51` 训练 Medivac
+- `08:53` 建造 MissileTurret
+- `08:56` 训练 WidowMine
+- `08:57` 训练 WidowMine
+- `09:01` 训练 Marine
+- `09:03` 训练 SCV
+- `09:04` 训练 SCV
+- `09:07` 建造 MissileTurret
+- `09:08` 训练 Marine
+- `09:08` 训练 Marine
+- `09:12` 研究 DrillingClaws
+- `09:15` 训练 SCV
+- `09:21` 建造 SensorTower
+- `09:22` 训练 Marine
+- `09:23` 训练 SiegeTank
+- `09:23` 训练 WidowMine
+- `09:26` 训练 SCV
+- `09:27` 训练 Marine
+- `09:29` 建造 MissileTurret
+- `09:32` 训练 SCV
+
+### &lt;大李子军团&gt; clo（异虫）
+
+- `00:00` 孵化 Drone
+- `00:10` 孵化 Drone
+- `00:16` 孵化 Drone
+- `00:22` 孵化 Drone
+- `00:33` 孵化 Overlord
+- `00:51` 孵化 Drone
+- `01:02` 孵化 Drone
+- `01:08` 建造 SpawningPool
+- `01:12` 孵化 Drone
+- `01:21` 孵化 Drone
+- `01:37` 建造 Hatchery
+- `01:40` 孵化 Drone
+- `01:43` 建造 Extractor
+- `01:56` 孵化 Zergling
+- `01:57` 孵化 Queen
+- `02:01` 孵化 Drone
+- `02:07` 孵化 Overlord
+- `02:30` 孵化 Drone
+- `02:32` 孵化 Queen
+- `02:33` 孵化 Drone
+- `02:47` 孵化 Drone
+- `02:50` 孵化 Queen
+- `02:51` 孵化 Drone
+- `03:01` 建造 Hatchery
+- `03:03` 孵化 Drone
+- `03:06` 孵化 Drone
+- `03:09` 孵化 Drone
+- `03:15` 进化 MetabolicBoost
+- `03:22` 建造 SporeCrawler
+- `03:25` 孵化 Overlord
+- `03:28` 孵化 Drone
+- `03:36` 孵化 Overlord
+- `03:43` 建造 CreepTumor
+- `03:44` 孵化 Drone
+- `03:47` 孵化 Drone
+- `03:52` 孵化 Drone
+- `03:56` 孵化 Queen
+- `04:00` 孵化 Drone
+- `04:04` 孵化 Overlord
+- `04:06` 孵化 Drone
+- `04:11` 孵化 Zergling
+- `04:13` 孵化 Drone
+- `04:15` 孵化 Overlord
+- `04:15` 建造 CreepTumor
+- `04:17` 孵化 Drone
+- `04:24` 孵化 Queen
+- `04:25` 孵化 Drone
+- `04:28` 孵化 Drone
+- `04:33` 孵化 Drone
+- `04:35` 孵化 Drone
+- `04:38` 升级为 Lair
+- `04:39` 孵化 Drone
+- `04:42` 孵化 Drone
+- `04:44` 孵化 Zergling
+- `04:48` 孵化 Zergling
+- `05:02` 孵化 Drone
+- `05:03` 孵化 Drone
+- `05:07` 孵化 Drone
+- `05:12` 建造 Hatchery
+- `05:15` 建造 SporeCrawler
+- `05:15` 孵化 Drone
+- `05:16` 孵化 Drone
+- `05:19` 建造 SporeCrawler
+- `05:23` 建造 CreepTumor
+- `05:24` 孵化 Overlord
+- `05:25` 建造 CreepTumor
+- `05:26` 建造 SporeCrawler
+- `05:31` 孵化 Overlord
+- `05:36` 建造 Spire
+- `05:36` 建造 Extractor
+- `05:39` 变形 Overseer
+- `05:41` 建造 Extractor
+- `05:44` 孵化 Drone
+- `05:45` 孵化 Drone
+- `05:46` 孵化 Drone
+- `05:48` 孵化 Drone
+- `05:56` 孵化 Drone
+- `05:58` 孵化 Drone
+- `06:00` 建造 SporeCrawler
+- `06:01` 建造 Extractor
+- `06:02` 变形 Overseer
+- `06:07` 孵化 Drone
+- `06:07` 孵化 Drone
+- `06:11` 建造 BanelingNest
+- `06:18` 孵化 Drone
+- `06:18` 孵化 Drone
+- `06:21` 孵化 Drone
+- `06:24` 孵化 Overlord
+- `06:31` 孵化 Drone
+- `06:31` 孵化 Drone
+- `06:31` 孵化 Drone
+- `06:41` 孵化 Overlord
+- `06:42` 孵化 Queen
+- `06:46` 孵化 Mutalisk
+- `06:55` 孵化 Drone
+- `06:55` 孵化 Drone
+- `06:55` 孵化 Drone
+- `06:59` 孵化 Overlord
+- `07:02` 进化 CentrifugalHooks
+- `07:03` 建造 EvolutionChamber
+- `07:07` 孵化 Overlord
+- `07:19` 孵化 Mutalisk
+- `07:20` 孵化 Zergling
+- `07:25` 孵化 Mutalisk
+- `07:26` 孵化 Zergling
+- `07:27` 建造 CreepTumor
+- `07:28` 孵化 Overlord
+- `07:28` 建造 CreepTumor
+- `07:32` 研究 ZergGroundArmorsLevel1
+- `07:34` 研究 ZergMeleeWeaponsLevel1
+- `07:36` 孵化 Zergling
+- `07:38` 孵化 Zergling
+- `07:43` 孵化 Mutalisk
+- `07:46` 孵化 Zergling
+- `07:58` 孵化 Zergling
+- `08:06` 建造 CreepTumor
+- `08:08` 孵化 Zergling
+- `08:09` 孵化 Overlord
+- `08:19` 建造 Extractor
+- `08:22` 建造 InfestationPit
+- `08:24` 孵化 Overlord
+- `08:26` 孵化 Drone
+- `08:29` 孵化 Drone
+- `08:44` 孵化 Zergling
+- `08:51` 孵化 Zergling
+- `08:58` 建造 CreepTumor
+- `09:00` 建造 Hatchery
+- `09:01` 孵化 Drone
+- `09:02` 孵化 Drone
+- `09:03` 孵化 Drone
+- `09:05` 升级为 Hive
+- `09:12` 研究 ZergFlyerWeaponsLevel1
+- `09:14` 孵化 Drone
+- `09:14` 孵化 Drone
+- `09:14` 孵化 Drone
+- `09:16` 建造 CreepTumor（队列）
+- `09:18` 建造 Hatchery
+- `09:20` 孵化 Drone
+- `09:35` 孵化 Infestor
+- `09:36` 孵化 Infestor
+- `09:38` 孵化 Infestor
+- `09:38` 孵化 Overlord
+- `09:38` 建造 CreepTumor
+
+## 实际生产、完成与技能事件
+
+> 本节来自 Tracker 实际事件。单位时间表示出生/完成，建筑分别记录开工和完工；幻象、MULE、力场等会标明生成技能，不与真实生产混淆。
+
+### &lt;九九八十一&gt; 绫袖舞霓裳（Terran）
+
+- 开局资产：SCV × 8、CommandCenter × 1
+
+- `00:00` 升级完成 RewardDanceOverlord，位置未知
+- `00:00` 升级完成 RewardDanceStalker，位置未知
+- `00:00` 升级完成 RewardDanceGhost，位置未知
+- `00:00` 升级完成 RewardDanceColossus，位置未知
+- `00:00` 升级完成 RewardDanceRoach，位置未知
+- `00:00` 升级完成 RewardDanceOracle，位置未知
+- `00:00` 升级完成 RewardDanceMule，位置未知
+- `00:00` 升级完成 RewardDanceViking，位置未知
+- `00:00` 升级完成 RewardDanceInfestor，位置未知
+- `00:12` 单位完成 SCV（来源：CommandCenterTrain），(144.0, 152.0)
+- `00:24` 单位完成 SCV（来源：CommandCenterTrain），(142.0, 146.0)
+- `00:28` 开始建造 SupplyDepot，(135.0, 136.0)
+- `00:36` 单位完成 SCV（来源：CommandCenterTrain），(146.0, 150.0)
+- `00:49` 单位完成 SCV（来源：CommandCenterTrain），(146.0, 150.0)
+- `00:49` 建筑完成 SupplyDepot，(135.0, 136.0)
+- `00:53` 开始建造 Barracks，(133.0, 138.0)
+- `00:59` 变形完成 SupplyDepotLowered，(135.0, 136.0)
+- `01:01` 单位完成 SCV（来源：CommandCenterTrain），(146.0, 148.0)
+- `01:06` 开始建造 Refinery，(150.0, 145.0)
+- `01:13` 单位完成 SCV（来源：CommandCenterTrain），(146.0, 150.0)
+- `01:25` 单位完成 SCV（来源：CommandCenterTrain），(146.0, 148.0)
+- `01:27` 建筑完成 Refinery，(150.0, 145.0)
+- `01:37` 单位完成 SCV（来源：CommandCenterTrain），(146.0, 150.0)
+- `01:40` 建筑完成 Barracks，(133.0, 138.0)
+- `01:59` 开始建造 CommandCenter，(146.0, 124.0)
+- `02:06` 变形完成 OrbitalCommand，(143.0, 149.0)
+- `02:08` 技能生成 MULE（来源：CalldownMULE），(149.0, 149.0)
+- `02:13` 开始建造 SupplyDepot，(138.0, 139.0)
+- `02:20` 单位完成 SCV（来源：CommandCenterTrain），(146.0, 150.0)
+- `02:22` 单位完成 Reaper（来源：BarracksTrain），(135.0, 136.0)
+- `02:32` 单位完成 SCV（来源：CommandCenterTrain），(146.0, 150.0)
+- `02:35` 建筑完成 SupplyDepot，(138.0, 139.0)
+- `02:38` 开始建造 Factory，(133.0, 141.0)
+- `02:40` 单位完成 Marine（来源：BarracksTrain），(135.0, 137.0)
+- `02:43` 变形完成 SupplyDepotLowered，(138.0, 139.0)
+- `02:45` 单位完成 SCV（来源：CommandCenterTrain），(146.0, 148.0)
+- `02:57` 单位完成 SCV（来源：CommandCenterTrain），(146.0, 148.0)
+- `03:00` 单位完成 Marine（来源：BarracksTrain），(135.0, 137.0)
+- `03:01` 开始建造 BarracksReactor，(136.0, 138.0)
+- `03:01` 变形完成 SupplyDepot，(135.0, 136.0)
+- `03:10` 建筑完成 CommandCenter，(146.0, 124.0)
+- `03:10` 开始建造 CommandCenter，(129.0, 149.0)
+- `03:11` 单位完成 SCV（来源：CommandCenterTrain），(146.0, 148.0)
+- `03:13` 技能生成 MULE（来源：CalldownMULE），(152.0, 123.0)
+- `03:19` 技能生成 KD8Charge（来源：KD8Charge），(41.0, 34.0)
+- `03:21` 建筑完成 Factory，(133.0, 141.0)
+- `03:23` 单位完成 SCV（来源：CommandCenterTrain），(146.0, 150.0)
+- `03:32` 开始建造 Starport，(134.0, 144.0)
+- `03:36` 变形完成 FactoryFlying，(133.0, 141.0)
+- `03:36` 建筑完成 BarracksReactor，(136.0, 138.0)
+- `03:37` 变形完成 BarracksFlying，(133.0, 138.0)
+- `03:37` 变形完成 Reactor，(136.0, 138.0)
+- `03:37` 单位完成 SCV（来源：CommandCenterTrain），(144.0, 152.0)
+- `03:42` 变形完成 Factory，(133.0, 141.0)
+- `03:42` 变形完成 FactoryReactor，(136.0, 138.0)
+- `03:42` 变形完成 SupplyDepotLowered，(135.0, 136.0)
+- `03:42` 变形完成 Barracks，(133.0, 138.0)
+- `03:45` 变形完成 OrbitalCommand，(146.0, 124.0)
+- `03:46` 技能生成 MULE（来源：CalldownMULE），(152.0, 125.0)
+- `03:48` 开始建造 BarracksTechLab，(136.0, 141.0)
+- `03:49` 单位完成 SCV（来源：CommandCenterTrain），(144.0, 152.0)
+- `03:53` 开始建造 Refinery，(141.0, 156.0)
+- `03:58` 单位完成 SCV（来源：CommandCenterTrain），(149.0, 125.0)
+- `04:02` 单位完成 SCV（来源：CommandCenterTrain），(144.0, 152.0)
+- `04:04` 单位完成 Hellion（来源：FactoryTrain），(135.0, 136.0)
+- `04:04` 单位完成 Hellion（来源：FactoryTrain），(135.0, 136.0)
+- `04:06` 建筑完成 BarracksTechLab，(136.0, 141.0)
+- `04:08` 建筑完成 Starport，(134.0, 144.0)
+- `04:09` 变形完成 BarracksFlying，(133.0, 138.0)
+- `04:09` 变形完成 TechLab，(136.0, 141.0)
+- `04:09` 变形完成 StarportFlying，(134.0, 144.0)
+- `04:11` 单位完成 SCV（来源：CommandCenterTrain），(149.0, 125.0)
+- `04:14` 单位完成 SCV（来源：CommandCenterTrain），(144.0, 152.0)
+- `04:15` 建筑完成 Refinery，(141.0, 156.0)
+- `04:15` 变形完成 Barracks，(133.0, 138.0)
+- `04:15` 变形完成 Starport，(134.0, 144.0)
+- `04:15` 变形完成 StarportTechLab，(136.0, 141.0)
+- `04:17` 技能生成 MULE（来源：CalldownMULE），(151.0, 128.0)
+- `04:22` 建筑完成 CommandCenter，(129.0, 149.0)
+- `04:24` 单位完成 SCV（来源：CommandCenterTrain），(148.0, 126.0)
+- `04:26` 单位完成 SCV（来源：CommandCenterTrain），(142.0, 146.0)
+- `04:26` 单位完成 Hellion（来源：FactoryTrain），(135.0, 136.0)
+- `04:26` 单位完成 Hellion（来源：FactoryTrain），(134.0, 136.0)
+- `04:36` 单位完成 SCV（来源：CommandCenterTrain），(148.0, 126.0)
+- `04:38` 单位完成 Marine（来源：BarracksTrain），(135.0, 143.0)
+- `04:38` 单位完成 SCV（来源：CommandCenterTrain），(142.0, 146.0)
+- `04:44` 开始建造 BarracksTechLab，(136.0, 144.0)
+- `04:45` 开始建造 SupplyDepot，(141.0, 120.0)
+- `04:48` 单位完成 SCV（来源：CommandCenterTrain），(148.0, 126.0)
+- `04:50` 单位完成 SCV（来源：CommandCenterTrain），(142.0, 146.0)
+- `04:50` 技能生成 MULE（来源：CalldownMULE），(152.0, 123.0)
+- `04:51` 变形完成 OrbitalCommand，(129.0, 149.0)
+- `05:01` 单位完成 SCV（来源：CommandCenterTrain），(148.0, 126.0)
+- `05:02` 建筑完成 BarracksTechLab，(136.0, 144.0)
+- `05:02` 单位完成 SCV（来源：CommandCenterTrain），(142.0, 146.0)
+- `05:03` 单位完成 Hellion（来源：FactoryTrain），(135.0, 136.0)
+- `05:04` 单位完成 Hellion（来源：FactoryTrain），(134.0, 136.0)
+- `05:05` 单位完成 Banshee（来源：StarportTrain），(134.0, 139.0)
+- `05:06` 建筑完成 SupplyDepot，(141.0, 120.0)
+- `05:08` 技能生成 MULE（来源：CalldownMULE），(152.0, 123.0)
+- `05:12` 单位完成 SCV（来源：CommandCenterTrain），(132.0, 148.0)
+- `05:15` 单位完成 SCV（来源：CommandCenterTrain），(148.0, 126.0)
+- `05:15` 单位完成 SCV（来源：CommandCenterTrain），(142.0, 146.0)
+- `05:15` 开始建造 SupplyDepot，(140.0, 122.0)
+- `05:24` 单位完成 SCV（来源：CommandCenterTrain），(132.0, 148.0)
+- `05:25` 技能生成 MULE（来源：CalldownMULE），(152.0, 123.0)
+- `05:25` 变形完成 SupplyDepotLowered，(141.0, 120.0)
+- `05:28` 单位完成 Hellion（来源：FactoryTrain），(133.0, 136.0)
+- `05:28` 单位完成 Hellion（来源：FactoryTrain），(132.0, 136.0)
+- `05:28` 开始建造 EngineeringBay，(142.0, 127.0)
+- `05:28` 开始建造 EngineeringBay，(145.0, 129.0)
+- `05:28` 开始建造 Refinery，(148.0, 131.0)
+- `05:28` 单位完成 Marine（来源：BarracksTrain），(135.0, 145.0)
+- `05:31` 单位完成 SCV（来源：CommandCenterTrain），(142.0, 146.0)
+- `05:32` 单位完成 SCV（来源：CommandCenterTrain），(148.0, 126.0)
+- `05:35` 开始建造 Refinery，(148.0, 117.0)
+- `05:36` 单位完成 SCV（来源：CommandCenterTrain），(132.0, 148.0)
+- `05:37` 建筑完成 SupplyDepot，(140.0, 122.0)
+- `05:37` 变形完成 OrbitalCommandFlying，(129.0, 149.0)
+- `05:41` 开始建造 SupplyDepot，(139.0, 124.0)
+- `05:42` 变形完成 FactoryFlying，(133.0, 141.0)
+- `05:42` 变形完成 Reactor，(136.0, 138.0)
+- `05:44` 单位完成 SCV（来源：CommandCenterTrain），(142.0, 146.0)
+- `05:45` 单位完成 SCV（来源：CommandCenterTrain），(148.0, 126.0)
+- `05:47` 开始建造 Barracks，(133.0, 138.0)
+- `05:49` 升级完成 BansheeCloak，位置未知
+- `05:50` 单位完成 Banshee（来源：StarportTrain），(134.0, 139.0)
+- `05:50` 建筑完成 Refinery，(148.0, 131.0)
+- `05:52` 开始建造 Barracks，(132.0, 151.0)
+- `05:52` 变形完成 StarportFlying，(134.0, 144.0)
+- `05:52` 变形完成 TechLab，(136.0, 141.0)
+- `05:53` 建筑完成 EngineeringBay，(142.0, 127.0)
+- `05:53` 变形完成 Factory，(133.0, 141.0)
+- `05:53` 开始建造 FactoryReactor，(136.0, 148.0)
+- `05:53` 建筑完成 EngineeringBay，(145.0, 129.0)
+- `05:53` 单位完成 Marine（来源：BarracksTrain），(134.0, 142.0)
+- `05:55` 变形完成 OrbitalCommand，(129.0, 149.0)
+- `05:56` 单位完成 SCV（来源：CommandCenterTrain），(142.0, 146.0)
+- `05:56` 建筑完成 Refinery，(148.0, 117.0)
+- `05:57` 单位完成 SCV（来源：CommandCenterTrain），(148.0, 126.0)
+- `05:59` 技能生成 MULE（来源：CalldownMULE），(152.0, 123.0)
+- `05:59` 技能生成 MULE（来源：CalldownMULE），(151.0, 122.0)
+- `06:02` 变形完成 Starport，(134.0, 144.0)
+- `06:02` 开始建造 StarportReactor，(144.0, 143.0)
+- `06:02` 建筑完成 SupplyDepot，(139.0, 124.0)
+- `06:04` 开始建造 SupplyDepot，(137.0, 125.0)
+- `06:08` 单位完成 SCV（来源：CommandCenterTrain），(141.0, 147.0)
+- `06:10` 单位完成 SCV（来源：CommandCenterTrain），(143.0, 123.0)
+- `06:10` 单位完成 SCV（来源：CommandCenterTrain），(117.0, 136.0)
+- `06:13` 开始建造 Barracks，(135.0, 155.0)
+- `06:14` 开始建造 Barracks，(135.0, 158.0)
+- `06:17` 单位完成 Marine（来源：BarracksTrain），(134.0, 142.0)
+- `06:20` 单位完成 SCV（来源：CommandCenterTrain），(141.0, 147.0)
+- `06:22` 单位完成 SCV（来源：CommandCenterTrain），(143.0, 123.0)
+- `06:24` 技能生成 MULE（来源：CalldownMULE），(119.0, 136.0)
+- `06:25` 单位完成 SCV（来源：CommandCenterTrain），(117.0, 136.0)
+- `06:25` 建筑完成 SupplyDepot，(137.0, 125.0)
+- `06:27` 开始建造 SupplyDepot，(111.0, 134.0)
+- `06:28` 开始建造 SupplyDepot，(110.0, 137.0)
+- `06:28` 开始建造 SupplyDepot，(110.0, 140.0)
+- `06:29` 建筑完成 FactoryReactor，(136.0, 148.0)
+- `06:32` 单位完成 SCV（来源：CommandCenterTrain），(141.0, 147.0)
+- `06:33` 变形完成 FactoryFlying，(133.0, 141.0)
+- `06:33` 变形完成 Reactor，(136.0, 148.0)
+- `06:34` 建筑完成 Barracks，(133.0, 138.0)
+- `06:34` 变形完成 BarracksReactor，(136.0, 138.0)
+- `06:35` 单位完成 Marine（来源：BarracksTrain），(134.0, 142.0)
+- `06:35` 单位完成 SCV（来源：CommandCenterTrain），(143.0, 123.0)
+- `06:37` 单位完成 SCV（来源：CommandCenterTrain），(117.0, 136.0)
+- `06:37` 建筑完成 StarportReactor，(144.0, 143.0)
+- `06:38` 建筑完成 Barracks，(132.0, 151.0)
+- `06:43` 变形完成 BarracksFlying，(132.0, 151.0)
+- `06:44` 单位完成 SCV（来源：CommandCenterTrain），(141.0, 147.0)
+- `06:49` 开始建造 SupplyDepot，(116.0, 133.0)
+- `06:49` 建筑完成 SupplyDepot，(111.0, 134.0)
+- `06:49` 开始建造 Refinery，(121.0, 133.0)
+- `06:49` 变形完成 Barracks，(132.0, 151.0)
+- `06:49` 变形完成 BarracksReactor，(136.0, 148.0)
+- `06:49` 建筑完成 SupplyDepot，(110.0, 137.0)
+- `06:49` 单位完成 SCV（来源：CommandCenterTrain），(143.0, 123.0)
+- `06:50` 单位完成 SCV（来源：CommandCenterTrain），(117.0, 136.0)
+- `06:50` 建筑完成 SupplyDepot，(110.0, 140.0)
+- `06:52` 升级完成 Stimpack，位置未知
+- `06:53` 单位完成 Marine（来源：BarracksTrain），(135.0, 143.0)
+- `06:53` 单位完成 Marine（来源：BarracksTrain），(135.0, 136.0)
+- `06:53` 单位完成 Marine（来源：BarracksTrain），(134.0, 136.0)
+- `06:56` 单位完成 SCV（来源：CommandCenterTrain），(141.0, 147.0)
+- `07:00` 建筑完成 Barracks，(135.0, 155.0)
+- `07:00` 技能生成 MULE（来源：CalldownMULE），(119.0, 136.0)
+- `07:00` 建筑完成 Barracks，(135.0, 158.0)
+- `07:00` 技能生成 MULE（来源：CalldownMULE），(119.0, 137.0)
+- `07:01` 变形完成 Factory，(133.0, 141.0)
+- `07:01` 变形完成 FactoryTechLab，(136.0, 141.0)
+- `07:01` 单位完成 SCV（来源：CommandCenterTrain），(143.0, 123.0)
+- `07:02` 单位完成 SCV（来源：CommandCenterTrain），(117.0, 136.0)
+- `07:05` 开始建造 BarracksReactor，(138.0, 155.0)
+- `07:05` 开始建造 BarracksReactor，(138.0, 158.0)
+- `07:05` 开始建造 Armory，(107.0, 139.0)
+- `07:08` 单位完成 Marine（来源：BarracksTrain），(133.0, 146.0)
+- `07:08` 单位完成 SCV（来源：CommandCenterTrain），(141.0, 147.0)
+- `07:08` 单位完成 Marine（来源：BarracksTrain），(134.0, 146.0)
+- `07:10` 建筑完成 SupplyDepot，(116.0, 133.0)
+- `07:10` 建筑完成 Refinery，(121.0, 133.0)
+- `07:10` 单位完成 Marine（来源：BarracksTrain），(135.0, 145.0)
+- `07:12` 单位完成 Medivac（来源：StarportTrain），(139.0, 141.0)
+- `07:12` 单位完成 Medivac（来源：StarportTrain），(140.0, 141.0)
+- `07:14` 单位完成 SCV（来源：CommandCenterTrain），(143.0, 123.0)
+- `07:14` 单位完成 SCV（来源：CommandCenterTrain），(117.0, 136.0)
+- `07:14` 单位完成 Marine（来源：BarracksTrain），(135.0, 136.0)
+- `07:14` 单位完成 Marine（来源：BarracksTrain），(134.0, 136.0)
+- `07:18` 开始建造 MissileTurret，(152.0, 117.0)
+- `07:20` 单位完成 SCV（来源：CommandCenterTrain），(141.0, 147.0)
+- `07:21` 开始建造 MissileTurret，(139.0, 153.0)
+- `07:21` 开始建造 MissileTurret，(117.0, 140.0)
+- `07:26` 单位完成 SCV（来源：CommandCenterTrain），(143.0, 123.0)
+- `07:26` 单位完成 SCV（来源：CommandCenterTrain），(117.0, 136.0)
+- `07:26` 单位完成 Marine（来源：BarracksTrain），(132.0, 146.0)
+- `07:26` 单位完成 Marine（来源：BarracksTrain），(134.0, 146.0)
+- `07:27` 开始建造 Factory，(111.0, 131.0)
+- `07:31` 技能生成 MULE（来源：CalldownMULE），(119.0, 136.0)
+- `07:32` 单位完成 SCV（来源：CommandCenterTrain），(141.0, 147.0)
+- `07:33` 单位完成 Marine（来源：BarracksTrain），(135.0, 136.0)
+- `07:33` 单位完成 Marine（来源：BarracksTrain），(134.0, 136.0)
+- `07:33` 单位完成 Marine（来源：BarracksTrain），(135.0, 145.0)
+- `07:36` 建筑完成 MissileTurret，(152.0, 117.0)
+- `07:39` 开始建造 MissileTurret，(143.0, 118.0)
+- `07:39` 建筑完成 MissileTurret，(139.0, 153.0)
+- `07:39` 建筑完成 MissileTurret，(117.0, 140.0)
+- `07:40` 开始建造 CommandCenter，(126.0, 120.0)
+- `07:40` 建筑完成 BarracksReactor，(138.0, 155.0)
+- `07:41` 单位完成 SiegeTank（来源：FactoryTrain），(131.0, 139.0)
+- `07:41` 建筑完成 BarracksReactor，(138.0, 158.0)
+- `07:44` 变形完成 SupplyDepotLowered，(116.0, 133.0)
+- `07:44` 单位完成 Marine（来源：BarracksTrain），(134.0, 146.0)
+- `07:44` 单位完成 Marine（来源：BarracksTrain），(134.0, 146.0)
+- `07:48` 开始建造 CommandCenter，(126.0, 120.0)
+- `07:50` 单位完成 Marine（来源：BarracksTrain），(135.0, 136.0)
+- `07:52` 建筑完成 Armory，(107.0, 139.0)
+- `07:53` 变形完成 SupplyDepotLowered，(110.0, 140.0)
+- `07:53` 单位完成 Marine（来源：BarracksTrain），(135.0, 136.0)
+- `07:54` 单位完成 Marine（来源：BarracksTrain），(135.0, 145.0)
+- `07:55` 升级完成 TerranInfantryWeaponsLevel1，位置未知
+- `07:55` 开始建造 MissileTurret，(108.0, 137.0)
+- `07:56` 单位完成 Medivac（来源：StarportTrain），(140.0, 141.0)
+- `07:56` 单位完成 Medivac（来源：StarportTrain），(140.0, 141.0)
+- `07:57` 建筑完成 MissileTurret，(143.0, 118.0)
+- `07:58` 升级完成 TerranInfantryArmorsLevel1，位置未知
+- `08:02` 单位完成 Marine（来源：BarracksTrain），(134.0, 146.0)
+- `08:02` 单位完成 Marine（来源：BarracksTrain），(134.0, 146.0)
+- `08:05` 变形完成 SiegeTankSieged，(131.0, 139.0)
+- `08:05` 单位完成 Marine（来源：BarracksTrain），(134.0, 156.0)
+- `08:05` 单位完成 Marine（来源：BarracksTrain），(134.0, 153.0)
+- `08:05` 单位完成 Marine（来源：BarracksTrain），(134.0, 156.0)
+- `08:06` 变形完成 HellionTank，(121.0, 113.0)
+- `08:06` 变形完成 HellionTank，(121.0, 115.0)
+- `08:06` 单位完成 Marine（来源：BarracksTrain），(134.0, 153.0)
+- `08:06` 变形完成 HellionTank，(135.0, 136.0)
+- `08:06` 变形完成 HellionTank，(156.0, 131.0)
+- `08:09` 单位完成 Marine（来源：BarracksTrain），(134.0, 136.0)
+- `08:09` 开始建造 SupplyDepot，(118.0, 145.0)
+- `08:10` 开始建造 SupplyDepot，(115.0, 146.0)
+- `08:10` 建筑完成 Factory，(111.0, 131.0)
+- `08:11` 开始建造 SupplyDepot，(113.0, 146.0)
+- `08:11` 单位完成 Marine（来源：BarracksTrain），(135.0, 137.0)
+- `08:13` 单位完成 Marine（来源：BarracksTrain），(132.0, 142.0)
+- `08:13` 建筑完成 MissileTurret，(108.0, 137.0)
+- `08:16` 升级完成 ShieldWall，位置未知
+- `08:18` 开始建造 FactoryReactor，(114.0, 131.0)
+- `08:21` 单位完成 SiegeTank（来源：FactoryTrain），(131.0, 138.0)
+- `08:21` 开始建造 SupplyDepot，(107.0, 142.0)
+- `08:22` 技能生成 MULE（来源：CalldownMULE），(114.0, 141.0)
+- `08:23` 开始建造 SupplyDepot，(108.0, 134.0)
+- `08:23` 开始建造 SupplyDepot，(106.0, 135.0)
+- `08:28` 单位完成 Marine（来源：BarracksTrain），(135.0, 153.0)
+- `08:28` 单位完成 Marine（来源：BarracksTrain），(136.0, 153.0)
+- `08:28` 单位完成 Marine（来源：BarracksTrain），(134.0, 146.0)
+- `08:28` 单位完成 Marine（来源：BarracksTrain），(134.0, 146.0)
+- `08:28` 单位完成 Marine（来源：BarracksTrain），(137.0, 159.0)
+- `08:28` 单位完成 Marine（来源：BarracksTrain），(137.0, 160.0)
+- `08:28` 单位完成 Marine（来源：BarracksTrain），(135.0, 136.0)
+- `08:29` 单位完成 Marine（来源：BarracksTrain），(135.0, 136.0)
+- `08:30` 单位完成 Marine（来源：BarracksTrain），(135.0, 145.0)
+- `08:31` 建筑完成 SupplyDepot，(118.0, 145.0)
+- `08:31` 建筑完成 SupplyDepot，(115.0, 146.0)
+- `08:32` 建筑完成 SupplyDepot，(113.0, 146.0)
+- `08:43` 建筑完成 SupplyDepot，(107.0, 142.0)
+- `08:43` 单位完成 SCV（来源：CommandCenterTrain），(117.0, 136.0)
+- `08:43` 单位完成 SCV（来源：CommandCenterTrain），(141.0, 147.0)
+- `08:43` 单位完成 SCV（来源：CommandCenterTrain），(143.0, 123.0)
+- `08:44` 建筑完成 SupplyDepot，(108.0, 134.0)
+- `08:45` 建筑完成 SupplyDepot，(106.0, 135.0)
+- `08:49` 单位完成 Marine（来源：BarracksTrain），(134.0, 146.0)
+- `08:49` 单位完成 Marine（来源：BarracksTrain），(135.0, 136.0)
+- `08:52` 技能生成 MULE（来源：CalldownMULE），(120.0, 137.0)
+- `08:53` 建筑完成 FactoryReactor，(114.0, 131.0)
+- `08:55` 单位完成 SCV（来源：CommandCenterTrain），(141.0, 147.0)
+- `08:55` 开始建造 MissileTurret，(119.0, 139.0)
+- `08:58` 单位完成 SCV（来源：CommandCenterTrain），(143.0, 123.0)
+- `09:00` 单位完成 Marine（来源：BarracksTrain），(134.0, 156.0)
+- `09:00` 单位完成 Marine（来源：BarracksTrain），(136.0, 153.0)
+- `09:01` 单位完成 Marine（来源：BarracksTrain），(134.0, 146.0)
+- `09:01` 单位完成 Marine（来源：BarracksTrain），(135.0, 136.0)
+- `09:01` 单位完成 Marine（来源：BarracksTrain），(134.0, 156.0)
+- `09:01` 单位完成 Marine（来源：BarracksTrain），(136.0, 153.0)
+- `09:01` 单位完成 SCV（来源：CommandCenterTrain），(117.0, 136.0)
+- `09:01` 单位完成 Marine（来源：BarracksTrain），(135.0, 145.0)
+- `09:06` 技能生成 MULE（来源：CalldownMULE），(120.0, 137.0)
+- `09:06` 技能生成 MULE（来源：CalldownMULE），(119.0, 137.0)
+- `09:06` 单位完成 Marine（来源：BarracksTrain），(134.0, 146.0)
+- `09:06` 单位完成 Marine（来源：BarracksTrain），(135.0, 136.0)
+- `09:07` 单位完成 SCV（来源：CommandCenterTrain），(141.0, 147.0)
+- `09:13` 建筑完成 MissileTurret，(119.0, 139.0)
+- `09:15` 单位完成 SCV（来源：CommandCenterTrain），(143.0, 123.0)
+- `09:15` 单位完成 SCV（来源：CommandCenterTrain），(117.0, 136.0)
+- `09:17` 建筑完成 CommandCenter，(126.0, 120.0)
+- `09:17` 单位完成 WidowMine（来源：FactoryTrain），(113.0, 129.0)
+- `09:18` 开始建造 MissileTurret，(142.0, 105.0)
+- `09:18` 单位完成 Marine（来源：BarracksTrain），(134.0, 156.0)
+- `09:18` 单位完成 Marine（来源：BarracksTrain），(136.0, 153.0)
+- `09:18` 单位完成 Marine（来源：BarracksTrain），(134.0, 146.0)
+- `09:18` 变形完成 CommandCenterFlying，(126.0, 120.0)
+- `09:19` 单位完成 Marine（来源：BarracksTrain），(135.0, 136.0)
+- `09:19` 单位完成 Marine（来源：BarracksTrain），(134.0, 156.0)
+- `09:19` 单位完成 WidowMine（来源：FactoryTrain），(113.0, 129.0)
+- `09:19` 单位完成 SCV（来源：CommandCenterTrain），(141.0, 147.0)
+- `09:19` 单位完成 Marine（来源：BarracksTrain），(136.0, 153.0)
+- `09:19` 单位完成 Marine（来源：BarracksTrain），(135.0, 145.0)
+- `09:21` 单位完成 Medivac（来源：StarportTrain），(139.0, 141.0)
+- `09:21` 单位完成 Medivac（来源：StarportTrain），(141.0, 141.0)
+- `09:23` 单位完成 SiegeTank（来源：FactoryTrain），(131.0, 138.0)
+- `09:24` 开始建造 SensorTower，(114.0, 129.0)
+- `09:24` 单位完成 Marine（来源：BarracksTrain），(134.0, 146.0)
+- `09:26` 单位完成 Marine（来源：BarracksTrain），(135.0, 136.0)
+- `09:27` 单位完成 SCV（来源：CommandCenterTrain），(143.0, 123.0)
+- `09:27` 单位完成 SCV（来源：CommandCenterTrain），(117.0, 136.0)
+- `09:30` 开始建造 MissileTurret，(143.0, 103.0)
+- `09:35` 单位完成 Marine（来源：BarracksTrain），(137.0, 159.0)
+- `09:36` 单位完成 Marine（来源：BarracksTrain），(135.0, 153.0)
+- `09:38` 变形完成 CommandCenter，(131.0, 112.0)
+- `09:38` 单位完成 SCV（来源：CommandCenterTrain），(141.0, 147.0)
+- `09:39` 单位完成 SCV（来源：CommandCenterTrain），(143.0, 123.0)
+
+### &lt;大李子军团&gt; clo（异虫）
+
+- 开局资产：Drone × 8、Hatchery × 1、Overlord × 1
+
+- `00:00` 升级完成 RewardDanceOverlord，位置未知
+- `00:00` 升级完成 RewardDanceStalker，位置未知
+- `00:00` 升级完成 RewardDanceGhost，位置未知
+- `00:00` 升级完成 RewardDanceColossus，位置未知
+- `00:00` 升级完成 RewardDanceRoach，位置未知
+- `00:00` 升级完成 RewardDanceOracle，位置未知
+- `00:00` 升级完成 RewardDanceMule，位置未知
+- `00:00` 升级完成 RewardDanceViking，位置未知
+- `00:00` 升级完成 RewardDanceInfestor，位置未知
+- `00:00` 变形完成 Egg，(40.0, 35.0)
+- `00:10` 变形完成 Egg，(41.0, 35.0)
+- `00:12` 单位完成 Drone（来源：LarvaTrain），(40.0, 35.0)
+- `00:12` 变形完成 Larva，(40.0, 35.0)
+- `00:16` 变形完成 Egg，(39.0, 35.0)
+- `00:22` 单位完成 Drone（来源：LarvaTrain），(41.0, 35.0)
+- `00:22` 变形完成 Larva，(41.0, 35.0)
+- `00:22` 变形完成 Egg，(38.0, 36.0)
+- `00:28` 单位完成 Drone（来源：LarvaTrain），(39.0, 35.0)
+- `00:28` 变形完成 Larva，(39.0, 35.0)
+- `00:33` 变形完成 Egg，(40.0, 35.0)
+- `00:34` 单位完成 Drone（来源：LarvaTrain），(37.0, 36.0)
+- `00:34` 变形完成 Larva，(38.0, 36.0)
+- `00:51` 单位完成 Overlord（来源：LarvaTrain），(40.0, 35.0)
+- `00:51` 变形完成 Larva，(40.0, 35.0)
+- `00:51` 变形完成 Egg，(41.0, 35.0)
+- `00:51` 变形完成 Egg，(39.0, 35.0)
+- `00:51` 变形完成 Egg，(41.0, 35.0)
+- `01:02` 变形完成 Egg，(40.0, 35.0)
+- `01:03` 单位完成 Drone（来源：LarvaTrain），(39.0, 35.0)
+- `01:03` 变形完成 Larva，(39.0, 35.0)
+- `01:03` 单位完成 Drone（来源：LarvaTrain），(41.0, 35.0)
+- `01:03` 变形完成 Larva，(41.0, 35.0)
+- `01:03` 单位完成 Drone（来源：LarvaTrain），(41.0, 35.0)
+- `01:03` 变形完成 Larva，(41.0, 35.0)
+- `01:09` 开始建造 SpawningPool，(39.0, 43.0)
+- `01:12` 变形完成 Egg，(40.0, 35.0)
+- `01:14` 单位完成 Drone（来源：LarvaTrain），(40.0, 35.0)
+- `01:14` 变形完成 Larva，(40.0, 35.0)
+- `01:21` 变形完成 Egg，(41.0, 35.0)
+- `01:24` 单位完成 Drone（来源：LarvaTrain），(40.0, 35.0)
+- `01:24` 变形完成 Larva，(40.0, 35.0)
+- `01:33` 单位完成 Drone（来源：LarvaTrain），(41.0, 35.0)
+- `01:33` 变形完成 Larva，(41.0, 35.0)
+- `01:38` 开始建造 Hatchery，(37.0, 63.0)
+- `01:40` 变形完成 Egg，(40.0, 35.0)
+- `01:45` 开始建造 Extractor，(33.0, 42.0)
+- `01:53` 单位完成 Drone（来源：LarvaTrain），(40.0, 35.0)
+- `01:53` 变形完成 Larva，(40.0, 35.0)
+- `01:55` 建筑完成 SpawningPool，(39.0, 43.0)
+- `01:56` 变形完成 Egg，(40.0, 35.0)
+- `02:01` 变形完成 Egg，(40.0, 35.0)
+- `02:07` 建筑完成 Extractor，(33.0, 42.0)
+- `02:07` 变形完成 Egg，(41.0, 35.0)
+- `02:13` 单位完成 Zergling（来源：LarvaTrain），(40.0, 35.0)
+- `02:13` 单位完成 Zergling（来源：LarvaTrain），(40.0, 34.0)
+- `02:13` 变形完成 Larva，(40.0, 35.0)
+- `02:13` 单位完成 Drone（来源：LarvaTrain），(40.0, 35.0)
+- `02:13` 变形完成 Larva，(40.0, 35.0)
+- `02:25` 单位完成 Overlord（来源：LarvaTrain），(41.0, 35.0)
+- `02:25` 变形完成 Larva，(41.0, 35.0)
+- `02:30` 变形完成 Egg，(41.0, 35.0)
+- `02:30` 变形完成 Egg，(40.0, 35.0)
+- `02:33` 单位完成 Queen（来源：TrainQueen），(40.0, 35.0)
+- `02:33` 变形完成 Egg，(39.0, 35.0)
+- `02:42` 单位完成 Drone（来源：LarvaTrain），(41.0, 35.0)
+- `02:42` 变形完成 Larva，(41.0, 35.0)
+- `02:43` 单位完成 Drone（来源：LarvaTrain），(40.0, 35.0)
+- `02:43` 变形完成 Larva，(40.0, 35.0)
+- `02:45` 单位完成 Drone（来源：LarvaTrain），(39.0, 35.0)
+- `02:45` 变形完成 Larva，(39.0, 35.0)
+- `02:47` 变形完成 Egg，(40.0, 35.0)
+- `02:49` 建筑完成 Hatchery，(37.0, 63.0)
+- `02:51` 变形完成 Egg，(41.0, 35.0)
+- `02:51` 变形完成 Egg，(37.0, 60.0)
+- `02:59` 单位完成 Drone（来源：LarvaTrain），(40.0, 35.0)
+- `02:59` 变形完成 Larva，(40.0, 35.0)
+- `03:03` 变形完成 Egg，(37.0, 60.0)
+- `03:03` 单位完成 Drone（来源：LarvaTrain），(41.0, 35.0)
+- `03:03` 变形完成 Larva，(41.0, 35.0)
+- `03:04` 单位完成 Drone（来源：LarvaTrain），(37.0, 60.0)
+- `03:04` 变形完成 Larva，(37.0, 60.0)
+- `03:04` 开始建造 Hatchery，(45.0, 85.0)
+- `03:06` 变形完成 Egg，(40.0, 35.0)
+- `03:08` 单位完成 Queen（来源：TrainQueen），(40.0, 35.0)
+- `03:09` 变形完成 Egg，(41.0, 35.0)
+- `03:15` 单位完成 Drone（来源：LarvaTrain），(37.0, 60.0)
+- `03:15` 变形完成 Larva，(37.0, 60.0)
+- `03:18` 单位完成 Drone（来源：LarvaTrain），(41.0, 34.0)
+- `03:18` 变形完成 Larva，(40.0, 35.0)
+- `03:19` 变形完成 CreepTumorBurrowed，(43.0, 66.0)
+- `03:21` 单位完成 Drone（来源：LarvaTrain），(41.0, 35.0)
+- `03:21` 变形完成 Larva，(41.0, 35.0)
+- `03:22` 开始建造 SporeCrawler，(43.0, 44.0)
+- `03:25` 变形完成 Egg，(39.0, 35.0)
+- `03:28` 变形完成 Egg，(40.0, 35.0)
+- `03:28` 变形完成 Egg，(37.0, 60.0)
+- `03:36` 变形完成 Egg，(36.0, 60.0)
+- `03:40` 单位完成 Drone（来源：LarvaTrain），(40.0, 35.0)
+- `03:40` 变形完成 Larva，(40.0, 35.0)
+- `03:40` 单位完成 Drone（来源：LarvaTrain），(37.0, 60.0)
+- `03:40` 变形完成 Larva，(37.0, 60.0)
+- `03:43` 开始建造 CreepTumor，(50.0, 73.0)
+- `03:43` 单位完成 Overlord（来源：LarvaTrain），(39.0, 35.0)
+- `03:43` 变形完成 Larva，(39.0, 35.0)
+- `03:44` 变形完成 Egg，(41.0, 35.0)
+- `03:44` 变形完成 Egg，(41.0, 35.0)
+- `03:45` 变形完成 Egg，(38.0, 60.0)
+- `03:45` 变形完成 Egg，(39.0, 35.0)
+- `03:45` 变形完成 Egg，(38.0, 36.0)
+- `03:45` 变形完成 Egg，(35.0, 61.0)
+- `03:47` 变形完成 Egg，(42.0, 36.0)
+- `03:52` 变形完成 Egg，(37.0, 60.0)
+- `03:54` 单位完成 Overlord（来源：LarvaTrain），(36.0, 60.0)
+- `03:54` 变形完成 Larva，(36.0, 60.0)
+- `03:55` 建筑完成 CreepTumor，(50.0, 73.0)
+- `03:55` 变形完成 CreepTumorBurrowed，(50.0, 73.0)
+- `03:56` 单位完成 Drone（来源：LarvaTrain），(41.0, 35.0)
+- `03:56` 变形完成 Larva，(41.0, 35.0)
+- `03:56` 单位完成 Drone（来源：LarvaTrain），(41.0, 35.0)
+- `03:56` 变形完成 Larva，(41.0, 35.0)
+- `03:57` 单位完成 Drone（来源：LarvaTrain），(35.0, 61.0)
+- `03:57` 变形完成 Larva，(35.0, 61.0)
+- `03:57` 单位完成 Drone（来源：LarvaTrain），(38.0, 36.0)
+- `03:57` 变形完成 Larva，(38.0, 36.0)
+- `03:57` 单位完成 Drone（来源：LarvaTrain），(38.0, 60.0)
+- `03:57` 变形完成 Larva，(38.0, 60.0)
+- `03:57` 单位完成 Drone（来源：LarvaTrain），(39.0, 35.0)
+- `03:57` 变形完成 Larva，(39.0, 35.0)
+- `03:59` 单位完成 Drone（来源：LarvaTrain），(42.0, 36.0)
+- `03:59` 变形完成 Larva，(42.0, 36.0)
+- `04:00` 变形完成 Egg，(38.0, 60.0)
+- `04:04` 变形完成 Egg，(41.0, 35.0)
+- `04:04` 单位完成 Drone（来源：LarvaTrain），(37.0, 60.0)
+- `04:04` 变形完成 Larva，(37.0, 60.0)
+- `04:06` 变形完成 Egg，(40.0, 35.0)
+- `04:11` 变形完成 Egg，(37.0, 60.0)
+- `04:11` 变形完成 Egg，(38.0, 60.0)
+- `04:11` 变形完成 Egg，(36.0, 60.0)
+- `04:12` 单位完成 Drone（来源：LarvaTrain），(38.0, 60.0)
+- `04:12` 变形完成 Larva，(38.0, 60.0)
+- `04:13` 变形完成 Egg，(39.0, 35.0)
+- `04:15` 变形完成 Egg，(39.0, 35.0)
+- `04:15` 开始建造 CreepTumor，(56.0, 75.0)
+- `04:15` 建筑完成 Hatchery，(45.0, 85.0)
+- `04:17` 变形完成 Egg，(45.0, 82.0)
+- `04:18` 单位完成 Drone（来源：LarvaTrain），(40.0, 35.0)
+- `04:18` 变形完成 Larva，(40.0, 35.0)
+- `04:21` 单位完成 Overlord（来源：LarvaTrain），(41.0, 35.0)
+- `04:21` 变形完成 Larva，(41.0, 35.0)
+- `04:25` 变形完成 Egg，(40.0, 35.0)
+- `04:25` 单位完成 Drone（来源：LarvaTrain），(39.0, 35.0)
+- `04:25` 变形完成 Larva，(39.0, 35.0)
+- `04:27` 建筑完成 CreepTumor，(56.0, 75.0)
+- `04:27` 变形完成 CreepTumorBurrowed，(56.0, 75.0)
+- `04:28` 变形完成 Egg，(36.0, 60.0)
+- `04:28` 变形完成 Egg，(46.0, 82.0)
+- `04:28` 单位完成 Zergling（来源：LarvaTrain），(37.0, 60.0)
+- `04:28` 单位完成 Zergling（来源：LarvaTrain），(37.0, 59.0)
+- `04:28` 变形完成 Larva，(37.0, 60.0)
+- `04:28` 单位完成 Zergling（来源：LarvaTrain），(36.0, 60.0)
+- `04:28` 单位完成 Zergling（来源：LarvaTrain），(36.0, 60.0)
+- `04:28` 变形完成 Larva，(36.0, 60.0)
+- `04:28` 单位完成 Zergling（来源：LarvaTrain），(37.0, 60.0)
+- `04:28` 单位完成 Zergling（来源：LarvaTrain），(39.0, 60.0)
+- `04:28` 变形完成 Larva，(38.0, 60.0)
+- `04:29` 单位完成 Drone（来源：LarvaTrain），(45.0, 82.0)
+- `04:29` 变形完成 Larva，(45.0, 82.0)
+- `04:31` 单位完成 Queen（来源：TrainQueen），(37.0, 60.0)
+- `04:32` 单位完成 Overlord（来源：LarvaTrain），(39.0, 35.0)
+- `04:32` 变形完成 Larva，(39.0, 35.0)
+- `04:33` 变形完成 Egg，(37.0, 60.0)
+- `04:33` 变形完成 Egg，(35.0, 61.0)
+- `04:34` 升级完成 zerglingmovementspeed，位置未知
+- `04:35` 变形完成 Egg，(41.0, 35.0)
+- `04:37` 单位完成 Drone（来源：LarvaTrain），(40.0, 35.0)
+- `04:37` 变形完成 Larva，(40.0, 35.0)
+- `04:39` 变形完成 Egg，(38.0, 36.0)
+- `04:40` 单位完成 Drone（来源：LarvaTrain），(36.0, 60.0)
+- `04:40` 变形完成 Larva，(36.0, 60.0)
+- `04:40` 单位完成 Drone（来源：LarvaTrain），(46.0, 82.0)
+- `04:40` 变形完成 Larva，(46.0, 82.0)
+- `04:42` 变形完成 Egg，(42.0, 36.0)
+- `04:42` 变形完成 Egg，(45.0, 82.0)
+- `04:44` 变形完成 Egg，(38.0, 60.0)
+- `04:44` 变形完成 Egg，(40.0, 35.0)
+- `04:45` 单位完成 Drone（来源：LarvaTrain），(38.0, 60.0)
+- `04:45` 变形完成 Larva，(37.0, 60.0)
+- `04:45` 单位完成 Drone（来源：LarvaTrain），(35.0, 61.0)
+- `04:45` 变形完成 Larva，(35.0, 61.0)
+- `04:47` 单位完成 Drone（来源：LarvaTrain），(41.0, 35.0)
+- `04:47` 变形完成 Larva，(41.0, 35.0)
+- `04:48` 变形完成 Egg，(46.0, 82.0)
+- `04:48` 变形完成 Egg，(39.0, 35.0)
+- `04:48` 变形完成 Egg，(41.0, 35.0)
+- `04:51` 单位完成 Drone（来源：LarvaTrain），(38.0, 36.0)
+- `04:51` 变形完成 Larva，(38.0, 36.0)
+- `04:51` 变形完成 CreepTumorBurrowed，(44.0, 93.0)
+- `04:54` 单位完成 Drone（来源：LarvaTrain），(42.0, 36.0)
+- `04:54` 变形完成 Larva，(42.0, 36.0)
+- `04:54` 单位完成 Drone（来源：LarvaTrain），(45.0, 82.0)
+- `04:54` 变形完成 Larva，(45.0, 82.0)
+- `05:00` 单位完成 Queen（来源：TrainQueen），(45.0, 82.0)
+- `05:01` 单位完成 Zergling（来源：LarvaTrain），(38.0, 60.0)
+- `05:01` 单位完成 Zergling（来源：LarvaTrain），(38.0, 59.0)
+- `05:01` 变形完成 Larva，(38.0, 60.0)
+- `05:01` 单位完成 Zergling（来源：LarvaTrain），(40.0, 35.0)
+- `05:01` 单位完成 Zergling（来源：LarvaTrain），(40.0, 34.0)
+- `05:01` 变形完成 Larva，(40.0, 35.0)
+- `05:02` 变形完成 Egg，(45.0, 82.0)
+- `05:02` 变形完成 Egg，(41.0, 35.0)
+- `05:03` 变形完成 Egg，(38.0, 60.0)
+- `05:03` 变形完成 Egg，(37.0, 60.0)
+- `05:05` 单位完成 Zergling（来源：LarvaTrain），(46.0, 82.0)
+- `05:05` 单位完成 Zergling（来源：LarvaTrain），(46.0, 81.0)
+- `05:05` 变形完成 Larva，(46.0, 82.0)
+- `05:05` 单位完成 Zergling（来源：LarvaTrain），(39.0, 35.0)
+- `05:05` 单位完成 Zergling（来源：LarvaTrain），(39.0, 35.0)
+- `05:05` 变形完成 Larva，(39.0, 35.0)
+- `05:05` 单位完成 Zergling（来源：LarvaTrain），(41.0, 35.0)
+- `05:05` 单位完成 Zergling（来源：LarvaTrain），(41.0, 34.0)
+- `05:05` 变形完成 Larva，(41.0, 35.0)
+- `05:07` 变形完成 Egg，(44.0, 82.0)
+- `05:07` 变形完成 Egg，(43.0, 83.0)
+- `05:14` 单位完成 Drone（来源：LarvaTrain），(46.0, 81.0)
+- `05:14` 变形完成 Larva，(45.0, 82.0)
+- `05:14` 单位完成 Drone（来源：LarvaTrain），(41.0, 35.0)
+- `05:14` 变形完成 Larva，(41.0, 35.0)
+- `05:15` 单位完成 Drone（来源：LarvaTrain），(38.0, 60.0)
+- `05:15` 变形完成 Larva，(38.0, 60.0)
+- `05:15` 变形完成 Egg，(37.0, 60.0)
+- `05:15` 单位完成 Drone（来源：LarvaTrain），(37.0, 60.0)
+- `05:15` 变形完成 Larva，(37.0, 60.0)
+- `05:15` 开始建造 SporeCrawler，(37.0, 36.0)
+- `05:16` 变形完成 Egg，(41.0, 35.0)
+- `05:19` 单位完成 Drone（来源：LarvaTrain），(43.0, 83.0)
+- `05:19` 变形完成 Larva，(44.0, 82.0)
+- `05:19` 单位完成 Drone（来源：LarvaTrain），(43.0, 83.0)
+- `05:19` 变形完成 Larva，(43.0, 83.0)
+- `05:19` 开始建造 SporeCrawler，(34.0, 63.0)
+- `05:23` 开始建造 Hatchery，(69.0, 51.0)
+- `05:23` 开始建造 CreepTumor，(49.0, 98.0)
+- `05:24` 变形完成 Egg，(40.0, 35.0)
+- `05:24` 变形完成 Egg，(36.0, 60.0)
+- `05:25` 开始建造 CreepTumor，(65.0, 77.0)
+- `05:26` 开始建造 SporeCrawler，(42.0, 84.0)
+- `05:27` 单位完成 Drone（来源：LarvaTrain），(37.0, 60.0)
+- `05:27` 变形完成 Larva，(37.0, 60.0)
+- `05:28` 单位完成 Drone（来源：LarvaTrain），(42.0, 35.0)
+- `05:28` 变形完成 Larva，(41.0, 35.0)
+- `05:31` 变形完成 Egg，(39.0, 35.0)
+- `05:31` 变形完成 Egg，(35.0, 61.0)
+- `05:35` 变形完成 Lair，(37.0, 63.0)
+- `05:35` 建筑完成 CreepTumor，(49.0, 98.0)
+- `05:35` 变形完成 CreepTumorBurrowed，(49.0, 98.0)
+- `05:37` 建筑完成 SporeCrawler，(37.0, 36.0)
+- `05:37` 建筑完成 CreepTumor，(65.0, 77.0)
+- `05:37` 变形完成 CreepTumorBurrowed，(65.0, 77.0)
+- `05:37` 开始建造 Extractor，(35.0, 56.0)
+- `05:37` 开始建造 Spire，(29.0, 61.0)
+- `05:38` 开始建造 Extractor，(35.0, 70.0)
+- `05:39` 变形完成 OverlordCocoon，(43.0, 41.0)
+- `05:41` 建筑完成 SporeCrawler，(34.0, 63.0)
+- `05:42` 单位完成 Overlord（来源：LarvaTrain），(40.0, 35.0)
+- `05:42` 变形完成 Larva，(40.0, 35.0)
+- `05:42` 单位完成 Overlord（来源：LarvaTrain），(35.0, 60.0)
+- `05:42` 变形完成 Larva，(36.0, 60.0)
+- `05:42` 开始建造 Extractor，(39.0, 90.0)
+- `05:42` 开始建造 Extractor，(45.0, 78.0)
+- `05:44` 变形完成 Egg，(44.0, 82.0)
+- `05:44` 变形完成 Egg，(43.0, 83.0)
+- `05:45` 变形完成 Egg，(46.0, 82.0)
+- `05:45` 变形完成 Egg，(45.0, 82.0)
+- `05:45` 变形完成 Egg，(38.0, 36.0)
+- `05:45` 变形完成 Egg，(42.0, 36.0)
+- `05:46` 变形完成 Egg，(37.0, 60.0)
+- `05:46` 变形完成 Egg，(38.0, 60.0)
+- `05:46` 变形完成 Egg，(40.0, 35.0)
+- `05:48` 变形完成 Egg，(36.0, 60.0)
+- `05:48` 建筑完成 SporeCrawler，(42.0, 84.0)
+- `05:48` 单位完成 Overlord（来源：LarvaTrain），(39.0, 35.0)
+- `05:48` 变形完成 Larva，(39.0, 35.0)
+- `05:49` 单位完成 Overlord（来源：LarvaTrain），(35.0, 61.0)
+- `05:49` 变形完成 Larva，(35.0, 61.0)
+- `05:51` 变形完成 Overseer，(142.0, 114.0)
+- `05:54` 技能生成 Changeling（来源：SpawnChangeling），(145.0, 119.0)
+- `05:56` 变形完成 Egg，(41.0, 35.0)
+- `05:56` 变形完成 Egg，(47.0, 83.0)
+- `05:56` 变形完成 Egg，(35.0, 61.0)
+- `05:56` 单位完成 Drone（来源：LarvaTrain），(44.0, 82.0)
+- `05:56` 变形完成 Larva，(44.0, 82.0)
+- `05:57` 单位完成 Drone（来源：LarvaTrain），(43.0, 83.0)
+- `05:57` 变形完成 Larva，(43.0, 83.0)
+- `05:57` 单位完成 Drone（来源：LarvaTrain），(46.0, 82.0)
+- `05:57` 变形完成 Larva，(46.0, 82.0)
+- `05:57` 单位完成 Drone（来源：LarvaTrain），(45.0, 82.0)
+- `05:57` 变形完成 Larva，(45.0, 82.0)
+- `05:57` 单位完成 Drone（来源：LarvaTrain），(38.0, 36.0)
+- `05:57` 变形完成 Larva，(38.0, 36.0)
+- `05:57` 变形完成 Egg，(48.0, 83.0)
+- `05:57` 单位完成 Drone（来源：LarvaTrain），(42.0, 35.0)
+- `05:57` 变形完成 Larva，(42.0, 36.0)
+- `05:58` 变形完成 Egg，(39.0, 61.0)
+- `05:58` 变形完成 Egg，(39.0, 35.0)
+- `05:58` 变形完成 Egg，(42.0, 36.0)
+- `05:58` 单位完成 Drone（来源：LarvaTrain），(37.0, 60.0)
+- `05:58` 变形完成 Larva，(37.0, 60.0)
+- `05:58` 单位完成 Drone（来源：LarvaTrain），(38.0, 60.0)
+- `05:58` 变形完成 Larva，(38.0, 60.0)
+- `05:58` 单位完成 Drone（来源：LarvaTrain），(40.0, 35.0)
+- `05:58` 变形完成 Larva，(40.0, 35.0)
+- `05:59` 建筑完成 Extractor，(35.0, 56.0)
+- `05:59` 建筑完成 Extractor，(35.0, 70.0)
+- `06:00` 单位完成 Drone（来源：LarvaTrain），(36.0, 60.0)
+- `06:00` 变形完成 Larva，(36.0, 60.0)
+- `06:02` 开始建造 SporeCrawler，(46.0, 39.0)
+- `06:02` 开始建造 Extractor，(42.0, 31.0)
+- `06:02` 变形完成 OverlordCocoon，(39.0, 35.0)
+- `06:03` 变形完成 CreepTumorBurrowed，(59.0, 66.0)
+- `06:04` 建筑完成 Extractor，(39.0, 90.0)
+- `06:04` 建筑完成 Extractor，(45.0, 78.0)
+- `06:07` 变形完成 Egg，(40.0, 35.0)
+- `06:07` 变形完成 Egg，(45.0, 82.0)
+- `06:07` 变形完成 Egg，(40.0, 61.0)
+- `06:07` 变形完成 Egg，(46.0, 82.0)
+- `06:07` 变形完成 Egg，(37.0, 60.0)
+- `06:08` 单位完成 Drone（来源：LarvaTrain），(41.0, 35.0)
+- `06:08` 变形完成 Larva，(41.0, 35.0)
+- `06:08` 单位完成 Drone（来源：LarvaTrain），(48.0, 83.0)
+- `06:08` 变形完成 Larva，(47.0, 83.0)
+- `06:08` 单位完成 Drone（来源：LarvaTrain），(35.0, 61.0)
+- `06:08` 变形完成 Larva，(35.0, 61.0)
+- `06:10` 单位完成 Drone（来源：LarvaTrain），(48.0, 82.0)
+- `06:10` 变形完成 Larva，(48.0, 83.0)
+- `06:10` 单位完成 Drone（来源：LarvaTrain），(42.0, 36.0)
+- `06:10` 变形完成 Larva，(42.0, 36.0)
+- `06:10` 单位完成 Drone（来源：LarvaTrain），(39.0, 36.0)
+- `06:10` 变形完成 Larva，(39.0, 35.0)
+- `06:10` 单位完成 Drone（来源：LarvaTrain），(39.0, 61.0)
+- `06:10` 变形完成 Larva，(39.0, 61.0)
+- `06:12` 开始建造 BanelingNest，(45.0, 89.0)
+- `06:14` 变形完成 Overseer，(39.0, 35.0)
+- `06:17` 技能生成 Changeling（来源：SpawnChangeling），(50.0, 83.0)
+- `06:18` 变形完成 Egg，(37.0, 60.0)
+- `06:18` 变形完成 Egg，(46.0, 82.0)
+- `06:18` 变形完成 Egg，(44.0, 82.0)
+- `06:18` 变形完成 Egg，(43.0, 83.0)
+- `06:18` 变形完成 Egg，(41.0, 35.0)
+- `06:19` 单位完成 Drone（来源：LarvaTrain），(40.0, 35.0)
+- `06:19` 变形完成 Larva，(40.0, 35.0)
+- `06:19` 单位完成 Drone（来源：LarvaTrain），(45.0, 82.0)
+- `06:19` 变形完成 Larva，(45.0, 82.0)
+- `06:19` 单位完成 Drone（来源：LarvaTrain），(39.0, 61.0)
+- `06:19` 变形完成 Larva，(40.0, 61.0)
+- `06:19` 单位完成 Drone（来源：LarvaTrain），(47.0, 82.0)
+- `06:19` 变形完成 Larva，(46.0, 82.0)
+- `06:19` 单位完成 Drone（来源：LarvaTrain），(37.0, 60.0)
+- `06:19` 变形完成 Larva，(37.0, 60.0)
+- `06:21` 变形完成 Egg，(38.0, 60.0)
+- `06:23` 建筑完成 SporeCrawler，(46.0, 39.0)
+- `06:23` 建筑完成 Extractor，(42.0, 31.0)
+- `06:24` 变形完成 Egg，(38.0, 60.0)
+- `06:28` 变形完成 OverseerSiegeMode，(159.0, 159.0)
+- `06:30` 单位完成 Drone（来源：LarvaTrain），(37.0, 60.0)
+- `06:30` 变形完成 Larva，(37.0, 60.0)
+- `06:30` 单位完成 Drone（来源：LarvaTrain），(46.0, 82.0)
+- `06:30` 变形完成 Larva，(46.0, 82.0)
+- `06:30` 单位完成 Drone（来源：LarvaTrain），(44.0, 82.0)
+- `06:30` 变形完成 Larva，(44.0, 82.0)
+- `06:30` 单位完成 Drone（来源：LarvaTrain），(43.0, 83.0)
+- `06:30` 变形完成 Larva，(43.0, 83.0)
+- `06:30` 单位完成 Drone（来源：LarvaTrain），(41.0, 35.0)
+- `06:30` 变形完成 Larva，(41.0, 35.0)
+- `06:31` 变形完成 Egg，(36.0, 60.0)
+- `06:31` 变形完成 Egg，(40.0, 35.0)
+- `06:31` 变形完成 Egg，(39.0, 35.0)
+- `06:31` 变形完成 Egg，(45.0, 82.0)
+- `06:33` 单位完成 Drone（来源：LarvaTrain），(38.0, 60.0)
+- `06:33` 变形完成 Larva，(38.0, 60.0)
+- `06:35` 建筑完成 Hatchery，(69.0, 51.0)
+- `06:41` 变形完成 Egg，(46.0, 82.0)
+- `06:42` 单位完成 Overlord（来源：LarvaTrain），(38.0, 60.0)
+- `06:42` 变形完成 Larva，(38.0, 60.0)
+- `06:43` 单位完成 Drone（来源：LarvaTrain），(36.0, 60.0)
+- `06:43` 变形完成 Larva，(36.0, 60.0)
+- `06:43` 单位完成 Drone（来源：LarvaTrain），(40.0, 35.0)
+- `06:43` 变形完成 Larva，(40.0, 35.0)
+- `06:43` 单位完成 Drone（来源：LarvaTrain），(39.0, 35.0)
+- `06:43` 变形完成 Larva，(39.0, 35.0)
+- `06:43` 单位完成 Drone（来源：LarvaTrain），(45.0, 82.0)
+- `06:43` 变形完成 Larva，(45.0, 82.0)
+- `06:43` 建筑完成 Spire，(29.0, 61.0)
+- `06:46` 变形完成 Egg，(37.0, 60.0)
+- `06:47` 变形完成 Egg，(69.0, 48.0)
+- `06:47` 变形完成 Egg，(70.0, 48.0)
+- `06:47` 变形完成 Egg，(38.0, 36.0)
+- `06:47` 变形完成 Egg，(42.0, 36.0)
+- `06:55` 变形完成 Egg，(35.0, 61.0)
+- `06:55` 建筑完成 BanelingNest，(45.0, 89.0)
+- `06:55` 变形完成 Egg，(44.0, 82.0)
+- `06:55` 变形完成 Egg，(36.0, 60.0)
+- `06:55` 变形完成 Egg，(41.0, 35.0)
+- `06:55` 变形完成 Egg，(43.0, 83.0)
+- `06:58` 单位完成 Overlord（来源：LarvaTrain），(47.0, 82.0)
+- `06:58` 变形完成 Larva，(46.0, 82.0)
+- `06:59` 变形完成 Egg，(37.0, 60.0)
+- `07:05` 开始建造 EvolutionChamber，(30.0, 38.0)
+- `07:05` 开始建造 EvolutionChamber，(30.0, 35.0)
+- `07:07` 变形完成 Egg，(46.0, 82.0)
+- `07:07` 单位完成 Drone（来源：LarvaTrain），(35.0, 61.0)
+- `07:07` 变形完成 Larva，(35.0, 61.0)
+- `07:07` 变形完成 Egg，(39.0, 61.0)
+- `07:07` 单位完成 Drone（来源：LarvaTrain），(44.0, 82.0)
+- `07:07` 变形完成 Larva，(44.0, 82.0)
+- `07:07` 单位完成 Drone（来源：LarvaTrain），(36.0, 60.0)
+- `07:07` 变形完成 Larva，(36.0, 60.0)
+- `07:07` 单位完成 Drone（来源：LarvaTrain），(43.0, 83.0)
+- `07:07` 变形完成 Larva，(43.0, 83.0)
+- `07:07` 单位完成 Drone（来源：LarvaTrain），(41.0, 35.0)
+- `07:07` 变形完成 Larva，(41.0, 35.0)
+- `07:10` 单位完成 Mutalisk（来源：LarvaTrain），(37.0, 60.0)
+- `07:10` 变形完成 Larva，(37.0, 60.0)
+- `07:10` 单位完成 Mutalisk（来源：LarvaTrain），(42.0, 36.0)
+- `07:10` 变形完成 Larva，(42.0, 36.0)
+- `07:10` 单位完成 Mutalisk（来源：LarvaTrain），(38.0, 36.0)
+- `07:10` 变形完成 Larva，(38.0, 36.0)
+- `07:10` 单位完成 Mutalisk（来源：LarvaTrain），(70.0, 48.0)
+- `07:10` 变形完成 Larva，(70.0, 48.0)
+- `07:10` 单位完成 Mutalisk（来源：LarvaTrain），(69.0, 48.0)
+- `07:10` 变形完成 Larva，(69.0, 48.0)
+- `07:17` 单位完成 Overlord（来源：LarvaTrain），(37.0, 60.0)
+- `07:17` 变形完成 Larva，(37.0, 60.0)
+- `07:18` 单位完成 Queen（来源：TrainQueen），(37.0, 60.0)
+- `07:19` 变形完成 Egg，(38.0, 60.0)
+- `07:19` 变形完成 Egg，(69.0, 48.0)
+- `07:19` 变形完成 Egg，(40.0, 35.0)
+- `07:19` 变形完成 Egg，(39.0, 35.0)
+- `07:20` 变形完成 Egg，(41.0, 35.0)
+- `07:20` 变形完成 Egg，(45.0, 82.0)
+- `07:20` 变形完成 Egg，(47.0, 83.0)
+- `07:20` 变形完成 Egg，(48.0, 83.0)
+- `07:20` 变形完成 Egg，(37.0, 60.0)
+- `07:20` 变形完成 Egg，(70.0, 48.0)
+- `07:20` 变形完成 Egg，(68.0, 48.0)
+- `07:25` 单位完成 Overlord（来源：LarvaTrain），(46.0, 82.0)
+- `07:25` 变形完成 Larva，(46.0, 82.0)
+- `07:25` 单位完成 Overlord（来源：LarvaTrain），(39.0, 61.0)
+- `07:25` 变形完成 Larva，(39.0, 61.0)
+- `07:25` 变形完成 Egg，(44.0, 82.0)
+- `07:26` 变形完成 Egg，(35.0, 61.0)
+- `07:27` 变形完成 Egg，(36.0, 60.0)
+- `07:27` 变形完成 Egg，(38.0, 60.0)
+- `07:27` 变形完成 Egg，(69.0, 48.0)
+- `07:27` 开始建造 CreepTumor，(70.0, 85.0)
+- `07:28` 变形完成 Egg，(67.0, 49.0)
+- `07:28` 开始建造 CreepTumor，(54.0, 103.0)
+- `07:30` 建筑完成 EvolutionChamber，(30.0, 38.0)
+- `07:30` 建筑完成 EvolutionChamber，(30.0, 35.0)
+- `07:36` 变形完成 Egg，(46.0, 82.0)
+- `07:36` 变形完成 Egg，(43.0, 83.0)
+- `07:36` 变形完成 Egg，(39.0, 35.0)
+- `07:36` 变形完成 Egg，(71.0, 49.0)
+- `07:37` 单位完成 Zergling（来源：LarvaTrain），(42.0, 35.0)
+- `07:37` 单位完成 Zergling（来源：LarvaTrain），(42.0, 34.0)
+- `07:37` 变形完成 Larva，(41.0, 35.0)
+- `07:37` 单位完成 Zergling（来源：LarvaTrain），(37.0, 60.0)
+- `07:37` 单位完成 Zergling（来源：LarvaTrain），(37.0, 59.0)
+- `07:37` 变形完成 Larva，(37.0, 60.0)
+- `07:37` 单位完成 Zergling（来源：LarvaTrain），(45.0, 82.0)
+- `07:37` 单位完成 Zergling（来源：LarvaTrain），(45.0, 81.0)
+- `07:37` 变形完成 Larva，(45.0, 82.0)
+- `07:37` 单位完成 Zergling（来源：LarvaTrain），(47.0, 83.0)
+- `07:37` 单位完成 Zergling（来源：LarvaTrain），(47.0, 82.0)
+- `07:37` 变形完成 Larva，(47.0, 83.0)
+- `07:37` 单位完成 Zergling（来源：LarvaTrain），(47.0, 84.0)
+- `07:37` 单位完成 Zergling（来源：LarvaTrain），(48.0, 83.0)
+- `07:37` 变形完成 Larva，(48.0, 83.0)
+- `07:37` 单位完成 Zergling（来源：LarvaTrain），(70.0, 48.0)
+- `07:37` 单位完成 Zergling（来源：LarvaTrain），(70.0, 48.0)
+- `07:37` 变形完成 Larva，(70.0, 48.0)
+- `07:37` 单位完成 Zergling（来源：LarvaTrain），(68.0, 48.0)
+- `07:37` 单位完成 Zergling（来源：LarvaTrain），(68.0, 47.0)
+- `07:37` 变形完成 Larva，(68.0, 48.0)
+- `07:38` 变形完成 Egg，(40.0, 35.0)
+- `07:40` 建筑完成 CreepTumor，(70.0, 85.0)
+- `07:40` 变形完成 CreepTumorBurrowed，(70.0, 85.0)
+- `07:40` 建筑完成 CreepTumor，(54.0, 103.0)
+- `07:40` 变形完成 CreepTumorBurrowed，(54.0, 103.0)
+- `07:42` 变形完成 CreepTumorBurrowed，(79.0, 56.0)
+- `07:43` 单位完成 Mutalisk（来源：LarvaTrain），(38.0, 61.0)
+- `07:43` 变形完成 Larva，(38.0, 60.0)
+- `07:43` 单位完成 Mutalisk（来源：LarvaTrain），(40.0, 35.0)
+- `07:43` 变形完成 Larva，(40.0, 35.0)
+- `07:43` 单位完成 Mutalisk（来源：LarvaTrain），(38.0, 35.0)
+- `07:43` 变形完成 Larva，(39.0, 35.0)
+- `07:43` 单位完成 Mutalisk（来源：LarvaTrain），(69.0, 48.0)
+- `07:43` 变形完成 Larva，(69.0, 48.0)
+- `07:43` 变形完成 Egg，(48.0, 83.0)
+- `07:44` 单位完成 Zergling（来源：LarvaTrain），(35.0, 61.0)
+- `07:44` 单位完成 Zergling（来源：LarvaTrain），(35.0, 60.0)
+- `07:44` 变形完成 Larva，(35.0, 61.0)
+- `07:44` 单位完成 Zergling（来源：LarvaTrain），(69.0, 48.0)
+- `07:44` 单位完成 Zergling（来源：LarvaTrain），(69.0, 47.0)
+- `07:44` 变形完成 Larva，(69.0, 48.0)
+- `07:44` 单位完成 Zergling（来源：LarvaTrain），(36.0, 60.0)
+- `07:44` 单位完成 Zergling（来源：LarvaTrain），(36.0, 59.0)
+- `07:44` 变形完成 Larva，(36.0, 60.0)
+- `07:44` 单位完成 Zergling（来源：LarvaTrain），(38.0, 60.0)
+- `07:44` 单位完成 Zergling（来源：LarvaTrain），(38.0, 59.0)
+- `07:44` 变形完成 Larva，(38.0, 60.0)
+- `07:46` 单位完成 Overlord（来源：LarvaTrain），(67.0, 49.0)
+- `07:46` 变形完成 Larva，(67.0, 49.0)
+- `07:46` 变形完成 Egg，(39.0, 61.0)
+- `07:47` 变形完成 Egg，(41.0, 35.0)
+- `07:47` 变形完成 Egg，(38.0, 36.0)
+- `07:47` 变形完成 Egg，(72.0, 49.0)
+- `07:47` 变形完成 Egg，(42.0, 83.0)
+- `07:47` 变形完成 Egg，(37.0, 60.0)
+- `07:47` 变形完成 Egg，(41.0, 35.0)
+- `07:47` 变形完成 Egg，(70.0, 48.0)
+- `07:49` 单位完成 Mutalisk（来源：LarvaTrain），(44.0, 82.0)
+- `07:49` 变形完成 Larva，(44.0, 82.0)
+- `07:51` 变形完成 BanelingCocoon，(108.0, 99.0)
+- `07:51` 变形完成 BanelingCocoon，(107.0, 98.0)
+- `07:51` 变形完成 BanelingCocoon，(107.0, 98.0)
+- `07:51` 变形完成 BanelingCocoon，(106.0, 99.0)
+- `07:51` 变形完成 BanelingCocoon，(108.0, 98.0)
+- `07:51` 变形完成 BanelingCocoon，(107.0, 99.0)
+- `07:51` 变形完成 BanelingCocoon，(107.0, 100.0)
+- `07:52` 技能生成 Changeling（来源：SpawnChangeling），(105.0, 96.0)
+- `07:53` 单位完成 Zergling（来源：LarvaTrain），(46.0, 82.0)
+- `07:53` 单位完成 Zergling（来源：LarvaTrain），(46.0, 81.0)
+- `07:53` 变形完成 Larva，(46.0, 82.0)
+- `07:53` 单位完成 Zergling（来源：LarvaTrain），(39.0, 35.0)
+- `07:53` 单位完成 Zergling（来源：LarvaTrain），(39.0, 34.0)
+- `07:53` 变形完成 Larva，(39.0, 35.0)
+- `07:53` 单位完成 Zergling（来源：LarvaTrain），(43.0, 83.0)
+- `07:53` 单位完成 Zergling（来源：LarvaTrain），(43.0, 82.0)
+- `07:53` 变形完成 Larva，(43.0, 83.0)
+- `07:53` 单位完成 Zergling（来源：LarvaTrain），(71.0, 49.0)
+- `07:53` 单位完成 Zergling（来源：LarvaTrain），(71.0, 48.0)
+- `07:53` 变形完成 Larva，(71.0, 49.0)
+- `07:54` 变形完成 BanelingCocoon，(106.0, 99.0)
+- `07:54` 变形完成 BanelingCocoon，(37.0, 60.0)
+- `07:55` 单位完成 Zergling（来源：LarvaTrain），(40.0, 35.0)
+- `07:55` 单位完成 Zergling（来源：LarvaTrain），(40.0, 34.0)
+- `07:55` 变形完成 Larva，(40.0, 35.0)
+- `07:58` 变形完成 Egg，(37.0, 60.0)
+- `07:58` 变形完成 Egg，(70.0, 48.0)
+- `07:58` 变形完成 Egg，(68.0, 48.0)
+- `07:58` 变形完成 Egg，(38.0, 60.0)
+- `07:58` 变形完成 Egg，(46.0, 82.0)
+- `07:58` 变形完成 Egg，(36.0, 60.0)
+- `07:58` 变形完成 Egg，(69.0, 48.0)
+- `08:00` 变形完成 BanelingCocoon，(107.0, 100.0)
+- `08:00` 变形完成 BanelingCocoon，(68.0, 47.0)
+- `08:00` 变形完成 BanelingCocoon，(42.0, 35.0)
+- `08:00` 变形完成 BanelingCocoon，(37.0, 59.0)
+- `08:03` 单位完成 Zergling（来源：LarvaTrain），(38.0, 61.0)
+- `08:03` 单位完成 Zergling（来源：LarvaTrain），(40.0, 62.0)
+- `08:03` 变形完成 Larva，(39.0, 61.0)
+- `08:04` 单位完成 Zergling（来源：LarvaTrain），(42.0, 83.0)
+- `08:04` 单位完成 Zergling（来源：LarvaTrain），(43.0, 83.0)
+- `08:04` 变形完成 Larva，(42.0, 83.0)
+- `08:04` 单位完成 Zergling（来源：LarvaTrain），(70.0, 48.0)
+- `08:04` 单位完成 Zergling（来源：LarvaTrain），(70.0, 48.0)
+- `08:04` 变形完成 Larva，(70.0, 48.0)
+- `08:04` 单位完成 Zergling（来源：LarvaTrain），(72.0, 49.0)
+- `08:04` 单位完成 Zergling（来源：LarvaTrain），(72.0, 48.0)
+- `08:04` 变形完成 Larva，(72.0, 49.0)
+- `08:04` 单位完成 Zergling（来源：LarvaTrain），(37.0, 60.0)
+- `08:04` 单位完成 Zergling（来源：LarvaTrain），(38.0, 60.0)
+- `08:04` 变形完成 Larva，(37.0, 60.0)
+- `08:04` 单位完成 Zergling（来源：LarvaTrain），(42.0, 35.0)
+- `08:04` 单位完成 Zergling（来源：LarvaTrain），(42.0, 35.0)
+- `08:04` 变形完成 Larva，(41.0, 35.0)
+- `08:04` 单位完成 Zergling（来源：LarvaTrain），(38.0, 36.0)
+- `08:04` 单位完成 Zergling（来源：LarvaTrain），(38.0, 36.0)
+- `08:04` 变形完成 Larva，(38.0, 36.0)
+- `08:04` 单位完成 Zergling（来源：LarvaTrain），(41.0, 35.0)
+- `08:04` 单位完成 Zergling（来源：LarvaTrain），(41.0, 34.0)
+- `08:04` 变形完成 Larva，(41.0, 35.0)
+- `08:05` 变形完成 Baneling，(108.0, 99.0)
+- `08:06` 变形完成 Baneling，(107.0, 98.0)
+- `08:06` 变形完成 Baneling，(107.0, 100.0)
+- `08:06` 变形完成 Baneling，(107.0, 98.0)
+- `08:06` 变形完成 Baneling，(107.0, 99.0)
+- `08:06` 变形完成 Baneling，(108.0, 98.0)
+- `08:06` 变形完成 Baneling，(106.0, 99.0)
+- `08:06` 开始建造 CreepTumor，(80.0, 62.0)
+- `08:07` 单位完成 Mutalisk（来源：LarvaTrain），(47.0, 84.0)
+- `08:07` 变形完成 Larva，(48.0, 83.0)
+- `08:08` 变形完成 Egg，(44.0, 82.0)
+- `08:08` 变形完成 Egg，(45.0, 82.0)
+- `08:08` 变形完成 Egg，(70.0, 48.0)
+- `08:08` 变形完成 Baneling，(106.0, 99.0)
+- `08:08` 变形完成 Baneling，(37.0, 60.0)
+- `08:09` 变形完成 Egg，(70.0, 48.0)
+- `08:13` 升级完成 CentrificalHooks，位置未知
+- `08:15` 变形完成 Baneling，(107.0, 100.0)
+- `08:15` 变形完成 Baneling，(68.0, 47.0)
+- `08:15` 变形完成 Baneling，(37.0, 59.0)
+- `08:15` 变形完成 Baneling，(42.0, 35.0)
+- `08:15` 单位完成 Zergling（来源：LarvaTrain），(37.0, 60.0)
+- `08:15` 单位完成 Zergling（来源：LarvaTrain），(37.0, 59.0)
+- `08:15` 变形完成 Larva，(37.0, 60.0)
+- `08:15` 单位完成 Zergling（来源：LarvaTrain），(39.0, 60.0)
+- `08:15` 单位完成 Zergling（来源：LarvaTrain），(39.0, 59.0)
+- `08:15` 变形完成 Larva，(38.0, 60.0)
+- `08:15` 单位完成 Zergling（来源：LarvaTrain），(69.0, 48.0)
+- `08:15` 单位完成 Zergling（来源：LarvaTrain），(69.0, 47.0)
+- `08:15` 变形完成 Larva，(69.0, 48.0)
+- `08:15` 单位完成 Zergling（来源：LarvaTrain），(36.0, 60.0)
+- `08:15` 单位完成 Zergling（来源：LarvaTrain），(36.0, 59.0)
+- `08:15` 变形完成 Larva，(36.0, 60.0)
+- `08:15` 单位完成 Zergling（来源：LarvaTrain），(68.0, 48.0)
+- `08:15` 单位完成 Zergling（来源：LarvaTrain），(68.0, 48.0)
+- `08:15` 变形完成 Larva，(68.0, 48.0)
+- `08:15` 单位完成 Zergling（来源：LarvaTrain），(70.0, 48.0)
+- `08:15` 单位完成 Zergling（来源：LarvaTrain），(70.0, 47.0)
+- `08:15` 变形完成 Larva，(70.0, 48.0)
+- `08:15` 单位完成 Zergling（来源：LarvaTrain），(46.0, 82.0)
+- `08:15` 单位完成 Zergling（来源：LarvaTrain），(46.0, 81.0)
+- `08:15` 变形完成 Larva，(46.0, 82.0)
+- `08:15` 变形完成 BanelingCocoon，(78.0, 85.0)
+- `08:16` 变形完成 BanelingCocoon，(69.0, 48.0)
+- `08:16` 变形完成 BanelingCocoon，(70.0, 48.0)
+- `08:16` 变形完成 BanelingCocoon，(68.0, 48.0)
+- `08:16` 变形完成 BanelingCocoon，(70.0, 48.0)
+- `08:16` 变形完成 BanelingCocoon，(42.0, 34.0)
+- `08:16` 变形完成 BanelingCocoon，(45.0, 82.0)
+- `08:16` 变形完成 BanelingCocoon，(45.0, 81.0)
+- `08:16` 变形完成 BanelingCocoon，(47.0, 83.0)
+- `08:16` 变形完成 BanelingCocoon，(47.0, 82.0)
+- `08:17` 变形完成 CreepTumorBurrowed，(82.0, 60.0)
+- `08:18` 建筑完成 CreepTumor，(80.0, 62.0)
+- `08:18` 变形完成 CreepTumorBurrowed，(80.0, 62.0)
+- `08:21` 开始建造 Extractor，(73.0, 44.0)
+- `08:21` 开始建造 Extractor，(76.0, 48.0)
+- `08:24` 变形完成 Egg，(37.0, 60.0)
+- `08:24` 开始建造 InfestationPit，(35.0, 30.0)
+- `08:24` 变形完成 Egg，(69.0, 48.0)
+- `08:25` 技能生成 Changeling（来源：SpawnChangeling），(133.0, 109.0)
+- `08:25` 单位完成 Zergling（来源：LarvaTrain），(44.0, 82.0)
+- `08:25` 单位完成 Zergling（来源：LarvaTrain），(44.0, 81.0)
+- `08:25` 变形完成 Larva，(44.0, 82.0)
+- `08:25` 单位完成 Zergling（来源：LarvaTrain），(71.0, 48.0)
+- `08:25` 单位完成 Zergling（来源：LarvaTrain），(71.0, 48.0)
+- `08:25` 变形完成 Larva，(70.0, 48.0)
+- `08:25` 单位完成 Zergling（来源：LarvaTrain），(46.0, 82.0)
+- `08:25` 单位完成 Zergling（来源：LarvaTrain），(46.0, 81.0)
+- `08:25` 变形完成 Larva，(45.0, 82.0)
+- `08:26` 变形完成 Egg，(68.0, 48.0)
+- `08:26` 变形完成 Egg，(38.0, 60.0)
+- `08:27` 单位完成 Overlord（来源：LarvaTrain），(70.0, 48.0)
+- `08:27` 变形完成 Larva，(70.0, 48.0)
+- `08:29` 变形完成 Egg，(40.0, 35.0)
+- `08:29` 变形完成 Egg，(36.0, 60.0)
+- `08:30` 变形完成 Baneling，(78.0, 85.0)
+- `08:30` 变形完成 Baneling，(42.0, 34.0)
+- `08:30` 变形完成 Baneling，(70.0, 48.0)
+- `08:30` 变形完成 Baneling，(47.0, 83.0)
+- `08:30` 变形完成 Baneling，(68.0, 48.0)
+- `08:30` 变形完成 Baneling，(69.0, 48.0)
+- `08:30` 变形完成 Baneling，(45.0, 81.0)
+- `08:30` 变形完成 Baneling，(45.0, 82.0)
+- `08:30` 变形完成 Baneling，(70.0, 48.0)
+- `08:30` 变形完成 Baneling，(47.0, 82.0)
+- `08:38` 单位完成 Drone（来源：LarvaTrain），(68.0, 48.0)
+- `08:38` 变形完成 Larva，(68.0, 48.0)
+- `08:38` 单位完成 Drone（来源：LarvaTrain），(38.0, 60.0)
+- `08:38` 变形完成 Larva，(38.0, 60.0)
+- `08:41` 单位完成 Drone（来源：LarvaTrain），(40.0, 35.0)
+- `08:41` 变形完成 Larva，(40.0, 35.0)
+- `08:41` 单位完成 Drone（来源：LarvaTrain），(36.0, 60.0)
+- `08:41` 变形完成 Larva，(36.0, 60.0)
+- `08:42` 单位完成 Overlord（来源：LarvaTrain），(37.0, 58.0)
+- `08:42` 变形完成 Larva，(37.0, 60.0)
+- `08:42` 单位完成 Overlord（来源：LarvaTrain），(69.0, 48.0)
+- `08:42` 变形完成 Larva，(69.0, 48.0)
+- `08:42` 建筑完成 Extractor，(73.0, 44.0)
+- `08:43` 建筑完成 Extractor，(76.0, 48.0)
+- `08:44` 变形完成 Egg，(70.0, 48.0)
+- `08:44` 变形完成 Egg，(41.0, 35.0)
+- `08:44` 变形完成 Egg，(39.0, 35.0)
+- `08:44` 变形完成 Egg，(38.0, 36.0)
+- `08:44` 变形完成 Egg，(44.0, 82.0)
+- `08:44` 变形完成 Egg，(35.0, 61.0)
+- `08:44` 变形完成 Egg，(36.0, 60.0)
+- `08:44` 变形完成 Egg，(70.0, 48.0)
+- `08:44` 变形完成 Egg，(67.0, 49.0)
+- `08:44` 变形完成 Egg，(46.0, 82.0)
+- `08:44` 变形完成 Egg，(40.0, 35.0)
+- `08:44` 变形完成 Egg，(42.0, 36.0)
+- `08:44` 变形完成 Egg，(43.0, 36.0)
+- `08:44` 变形完成 Egg，(38.0, 60.0)
+- `08:44` 变形完成 Egg，(47.0, 83.0)
+- `08:44` 变形完成 Egg，(45.0, 82.0)
+- `08:44` 变形完成 Egg，(43.0, 83.0)
+- `08:51` 变形完成 Egg，(45.0, 82.0)
+- `08:51` 变形完成 Egg，(41.0, 35.0)
+- `08:51` 变形完成 Egg，(71.0, 49.0)
+- `08:51` 变形完成 Egg，(37.0, 60.0)
+- `08:51` 变形完成 Egg，(69.0, 48.0)
+- `08:51` 变形完成 Egg，(39.0, 61.0)
+- `08:51` 变形完成 Egg，(40.0, 61.0)
+- `08:51` 变形完成 Egg，(68.0, 48.0)
+- `08:58` 开始建造 CreepTumor，(76.0, 86.0)
+- `09:00` 建筑完成 InfestationPit，(35.0, 30.0)
+- `09:01` 变形完成 Egg，(69.0, 48.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(70.0, 48.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(70.0, 48.0)
+- `09:01` 变形完成 Larva，(70.0, 48.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(42.0, 36.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(42.0, 35.0)
+- `09:01` 变形完成 Larva，(42.0, 36.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(39.0, 35.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(39.0, 35.0)
+- `09:01` 变形完成 Larva，(39.0, 35.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(38.0, 35.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(38.0, 35.0)
+- `09:01` 变形完成 Larva，(38.0, 36.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(44.0, 82.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(44.0, 81.0)
+- `09:01` 变形完成 Larva，(44.0, 82.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(41.0, 35.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(41.0, 34.0)
+- `09:01` 变形完成 Larva，(41.0, 35.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(67.0, 49.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(67.0, 48.0)
+- `09:01` 变形完成 Larva，(67.0, 49.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(35.0, 61.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(35.0, 60.0)
+- `09:01` 变形完成 Larva，(35.0, 61.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(36.0, 60.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(36.0, 59.0)
+- `09:01` 变形完成 Larva，(36.0, 60.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(40.0, 35.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(40.0, 34.0)
+- `09:01` 变形完成 Larva，(40.0, 35.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(46.0, 82.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(46.0, 81.0)
+- `09:01` 变形完成 Larva，(46.0, 82.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(70.0, 48.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(70.0, 47.0)
+- `09:01` 变形完成 Larva，(70.0, 48.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(43.0, 37.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(43.0, 37.0)
+- `09:01` 变形完成 Larva，(43.0, 36.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(43.0, 83.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(43.0, 82.0)
+- `09:01` 变形完成 Larva，(43.0, 83.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(45.0, 82.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(45.0, 81.0)
+- `09:01` 变形完成 Larva，(45.0, 82.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(47.0, 82.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(47.0, 82.0)
+- `09:01` 变形完成 Larva，(47.0, 83.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(38.0, 60.0)
+- `09:01` 单位完成 Zergling（来源：LarvaTrain），(38.0, 60.0)
+- `09:01` 变形完成 Larva，(38.0, 60.0)
+- `09:02` 变形完成 Egg，(37.0, 60.0)
+- `09:02` 变形完成 Egg，(42.0, 36.0)
+- `09:03` 变形完成 Egg，(44.0, 82.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(45.0, 82.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(45.0, 81.0)
+- `09:08` 变形完成 Larva，(45.0, 82.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(40.0, 60.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(39.0, 61.0)
+- `09:08` 变形完成 Larva，(40.0, 61.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(41.0, 35.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(41.0, 35.0)
+- `09:08` 变形完成 Larva，(41.0, 35.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(69.0, 48.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(69.0, 47.0)
+- `09:08` 变形完成 Larva，(69.0, 48.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(68.0, 48.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(68.0, 47.0)
+- `09:08` 变形完成 Larva，(68.0, 48.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(39.0, 60.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(38.0, 60.0)
+- `09:08` 变形完成 Larva，(39.0, 61.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(71.0, 49.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(71.0, 48.0)
+- `09:08` 变形完成 Larva，(71.0, 49.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(37.0, 60.0)
+- `09:08` 单位完成 Zergling（来源：LarvaTrain），(37.0, 59.0)
+- `09:08` 变形完成 Larva，(37.0, 60.0)
+- `09:10` 建筑完成 CreepTumor，(76.0, 86.0)
+- `09:10` 变形完成 CreepTumorBurrowed，(76.0, 86.0)
+- `09:11` 开始建造 Hatchery，(37.0, 121.0)
+- `09:13` 单位完成 Drone（来源：LarvaTrain），(69.0, 48.0)
+- `09:13` 变形完成 Larva，(69.0, 48.0)
+- `09:14` 变形完成 Egg，(70.0, 48.0)
+- `09:14` 变形完成 Egg，(46.0, 82.0)
+- `09:14` 单位完成 Drone（来源：LarvaTrain），(37.0, 60.0)
+- `09:14` 变形完成 Larva，(37.0, 60.0)
+- `09:14` 变形完成 Egg，(38.0, 60.0)
+- `09:14` 变形完成 Egg，(40.0, 35.0)
+- `09:14` 单位完成 Drone（来源：LarvaTrain），(42.0, 36.0)
+- `09:14` 变形完成 Larva，(42.0, 36.0)
+- `09:15` 单位完成 Drone（来源：LarvaTrain），(44.0, 82.0)
+- `09:15` 变形完成 Larva，(44.0, 82.0)
+- `09:16` 开始建造 CreepTumor，(87.0, 65.0)
+- `09:16` 开始建造 CreepTumor，(86.0, 66.0)
+- `09:20` 变形完成 Egg，(69.0, 48.0)
+- `09:21` 变形完成 Egg，(70.0, 48.0)
+- `09:21` 变形完成 Egg，(36.0, 60.0)
+- `09:21` 变形完成 Egg，(43.0, 83.0)
+- `09:21` 变形完成 Egg，(38.0, 60.0)
+- `09:21` 变形完成 Egg，(45.0, 82.0)
+- `09:21` 变形完成 Egg，(68.0, 48.0)
+- `09:24` 变形完成 BanelingCocoon，(44.0, 81.0)
+- `09:24` 变形完成 BanelingCocoon，(38.0, 60.0)
+- `09:24` 变形完成 BanelingCocoon，(35.0, 61.0)
+- `09:24` 变形完成 BanelingCocoon，(67.0, 49.0)
+- `09:24` 变形完成 BanelingCocoon，(42.0, 36.0)
+- `09:24` 变形完成 BanelingCocoon，(44.0, 82.0)
+- `09:25` 变形完成 BanelingCocoon，(70.0, 48.0)
+- `09:25` 变形完成 BanelingCocoon，(41.0, 34.0)
+- `09:26` 单位完成 Drone（来源：LarvaTrain），(70.0, 48.0)
+- `09:26` 变形完成 Larva，(70.0, 48.0)
+- `09:26` 单位完成 Drone（来源：LarvaTrain），(46.0, 82.0)
+- `09:26` 变形完成 Larva，(46.0, 82.0)
+- `09:26` 单位完成 Drone（来源：LarvaTrain），(40.0, 35.0)
+- `09:26` 变形完成 Larva，(40.0, 35.0)
+- `09:26` 单位完成 Drone（来源：LarvaTrain），(38.0, 60.0)
+- `09:26` 变形完成 Larva，(38.0, 60.0)
+- `09:27` 升级完成 ZergGroundArmorsLevel1，位置未知
+- `09:27` 变形完成 BanelingCocoon，(45.0, 82.0)
+- `09:27` 变形完成 BanelingCocoon，(43.0, 37.0)
+- `09:27` 变形完成 BanelingCocoon，(70.0, 48.0)
+- `09:27` 变形完成 BanelingCocoon，(45.0, 81.0)
+- `09:28` 建筑完成 CreepTumor，(87.0, 65.0)
+- `09:28` 建筑完成 CreepTumor，(86.0, 66.0)
+- `09:28` 变形完成 CreepTumorBurrowed，(86.0, 66.0)
+- `09:28` 变形完成 CreepTumorBurrowed，(87.0, 65.0)
+- `09:29` 开始建造 Hatchery，(93.0, 34.0)
+- `09:29` 升级完成 ZergMeleeWeaponsLevel1，位置未知
+- `09:29` 变形完成 CreepTumorBurrowed，(86.0, 67.0)
+- `09:32` 变形完成 CreepTumorBurrowed，(89.0, 65.0)
+- `09:32` 变形完成 BanelingCocoon，(70.0, 47.0)
+- `09:32` 变形完成 BanelingCocoon，(47.0, 82.0)
+- `09:32` 变形完成 BanelingCocoon，(43.0, 83.0)
+- `09:32` 变形完成 BanelingCocoon，(43.0, 82.0)
+- `09:32` 变形完成 BanelingCocoon，(67.0, 48.0)
+- `09:32` 变形完成 BanelingCocoon，(41.0, 35.0)
+- `09:32` 变形完成 BanelingCocoon，(36.0, 60.0)
+- `09:32` 变形完成 BanelingCocoon，(43.0, 37.0)
+- `09:33` 单位完成 Drone（来源：LarvaTrain），(69.0, 48.0)
+- `09:33` 变形完成 Larva，(69.0, 48.0)
+- `09:33` 单位完成 Drone（来源：LarvaTrain），(70.0, 48.0)
+- `09:33` 变形完成 Larva，(70.0, 48.0)
+- `09:33` 单位完成 Drone（来源：LarvaTrain），(36.0, 60.0)
+- `09:33` 变形完成 Larva，(36.0, 60.0)
+- `09:33` 单位完成 Drone（来源：LarvaTrain），(43.0, 82.0)
+- `09:33` 变形完成 Larva，(43.0, 83.0)
+- `09:33` 单位完成 Drone（来源：LarvaTrain），(38.0, 60.0)
+- `09:33` 变形完成 Larva，(38.0, 60.0)
+- `09:33` 单位完成 Drone（来源：LarvaTrain），(45.0, 82.0)
+- `09:33` 变形完成 Larva，(45.0, 82.0)
+- `09:33` 单位完成 Drone（来源：LarvaTrain），(68.0, 48.0)
+- `09:33` 变形完成 Larva，(68.0, 48.0)
+- `09:34` 变形完成 CreepTumorBurrowed，(88.0, 65.0)
+- `09:35` 变形完成 Egg，(46.0, 82.0)
+- `09:36` 变形完成 Egg，(36.0, 60.0)
+- `09:38` 变形完成 Baneling，(44.0, 81.0)
+- `09:38` 变形完成 Egg，(37.0, 60.0)
+- `09:38` 开始建造 CreepTumor，(53.0, 110.0)
+- `09:38` 变形完成 Baneling，(44.0, 82.0)
+- `09:38` 变形完成 Baneling，(67.0, 49.0)
+- `09:38` 变形完成 Baneling，(42.0, 36.0)
+- `09:38` 变形完成 Baneling，(38.0, 60.0)
+- `09:38` 变形完成 Baneling，(35.0, 61.0)
+- `09:39` 变形完成 Baneling，(70.0, 48.0)
+- `09:39` 变形完成 Baneling，(41.0, 34.0)
+
+## Tracker 确认的临时单位与技能实体
+
+> 这里记录能由 Tracker 生成实体直接确认的技能；不生成实体的技能仍需结合游戏指令或画面复核。
+
+### &lt;九九八十一&gt; 绫袖舞霓裳
+
+- `02:08` CalldownMULE → MULE，(149.0, 149.0)
+- `03:13` CalldownMULE → MULE，(152.0, 123.0)
+- `03:19` KD8Charge → KD8Charge，(41.0, 34.0)
+- `03:46` CalldownMULE → MULE，(152.0, 125.0)
+- `04:17` CalldownMULE → MULE，(151.0, 128.0)
+- `04:50` CalldownMULE → MULE，(152.0, 123.0)
+- `05:08` CalldownMULE → MULE，(152.0, 123.0)
+- `05:25` CalldownMULE → MULE，(152.0, 123.0)
+- `05:59` CalldownMULE → MULE，(152.0, 123.0)
+- `05:59` CalldownMULE → MULE，(151.0, 122.0)
+- `06:24` CalldownMULE → MULE，(119.0, 136.0)
+- `07:00` CalldownMULE → MULE，(119.0, 136.0)
+- `07:00` CalldownMULE → MULE，(119.0, 137.0)
+- `07:31` CalldownMULE → MULE，(119.0, 136.0)
+- `08:22` CalldownMULE → MULE，(114.0, 141.0)
+- `08:52` CalldownMULE → MULE，(120.0, 137.0)
+- `09:06` CalldownMULE → MULE，(120.0, 137.0)
+- `09:06` CalldownMULE → MULE，(119.0, 137.0)
+
+### &lt;大李子军团&gt; clo
+
+- `05:54` SpawnChangeling → Changeling，(145.0, 119.0)
+- `06:17` SpawnChangeling → Changeling，(50.0, 83.0)
+- `07:52` SpawnChangeling → Changeling，(105.0, 96.0)
+- `08:25` SpawnChangeling → Changeling，(133.0, 109.0)
+
+## 侦查与目标接触证据
+
+> Replay 不直接保存逐帧战争迷雾。本节汇总玩家对敌方单位下达的 TargetUnit 指令，可证明目标曾被获取，但不能替代完整视野覆盖图。
+
+### &lt;九九八十一&gt; 绫袖舞霓裳
+
+没有识别到对敌方单位的目标指令。
+
+### &lt;大李子军团&gt; clo
+
+没有识别到对敌方单位的目标指令。
+
+## 主要交战
+
+> 交战主体仍按单位死亡的时间与位置聚类；同时关联交战前 15 秒至结束时、目标落在附近的攻击类指令作为开火前奏证据。“较少损失方”仅按损失资源判断，不等同于真实团战胜负。
+
+### 交战 1：05:03 - 05:05
+
+- 位置：(27.8, 64.8)
+- 附近攻击指令证据：未识别到；本条仅由死亡聚类确认。
+- 聚类半径：20.0
+- 损失资源总值（矿物 + 瓦斯）：450
+- 较少损失方：&lt;大李子军团&gt; clo
+- 开战时交战附近部队组成（距开战最近的 ±15秒位置采样，距中心 ≤ 20.0）：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Hellion × 3
+  - &lt;大李子军团&gt; clo：Zergling × 4、Queen × 2、Overlord × 1
+- 开战时全图部队组成：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Hellion × 3、Marine × 3
+  - &lt;大李子军团&gt; clo：Zergling × 12、Overlord × 7、Queen × 4
+- &lt;九九八十一&gt; 绫袖舞霓裳：总损失 4 个单位，400 矿 / 0 气 / 8 人口
+  - 部队：4 个单位，400 矿 / 0 气 / 8 人口
+  - 逐单位：Hellion × 4，400 矿 / 0 气，击杀方：&lt;大李子军团&gt; clo
+- &lt;大李子军团&gt; clo：总损失 2 个单位，50 矿 / 0 气 / 1 人口
+  - 部队：2 个单位，50 矿 / 0 气 / 1 人口
+  - 逐单位：Zergling × 2，50 矿 / 0 气，击杀方：&lt;九九八十一&gt; 绫袖舞霓裳
+
+### 交战 2：07:45 - 07:46
+
+- 位置：(124.3, 121.7)
+- 附近攻击指令证据：未识别到；本条仅由死亡聚类确认。
+- 聚类半径：20.0
+- 损失资源总值（矿物 + 瓦斯）：525
+- 较少损失方：&lt;大李子军团&gt; clo
+- 开战时交战附近部队组成（距开战最近的 ±15秒位置采样，距中心 ≤ 20.0）：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Marine × 14、Hellion × 3、SiegeTank × 1
+  - &lt;大李子军团&gt; clo：Zergling × 4
+- 开战时全图部队组成：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Marine × 16、Hellion × 4、Medivac × 2、SiegeTank × 1
+  - &lt;大李子军团&gt; clo：Zergling × 36、Overlord × 13、Mutalisk × 9、Queen × 5、Overseer × 1
+- &lt;九九八十一&gt; 绫袖舞霓裳：总损失 1 个单位，400 矿 / 0 气 / 0 人口
+  - 建筑：1 个单位，400 矿 / 0 气 / 0 人口
+  - 逐单位：CommandCenter × 1，400 矿 / 0 气，击杀方：&lt;九九八十一&gt; 绫袖舞霓裳
+- &lt;大李子军团&gt; clo：总损失 5 个单位，125 矿 / 0 气 / 2.5 人口
+  - 部队：5 个单位，125 矿 / 0 气 / 2.5 人口
+  - 逐单位：Zergling × 5，125 矿 / 0 气，击杀方：&lt;九九八十一&gt; 绫袖舞霓裳
+
+### 交战 3：08:31 - 08:42
+
+- 位置：(123.2, 120.1)
+- 附近攻击指令证据：未识别到；本条仅由死亡聚类确认。
+- 聚类半径：20.0
+- 损失资源总值（矿物 + 瓦斯）：4125
+- 较少损失方：&lt;九九八十一&gt; 绫袖舞霓裳
+- 开战时交战附近部队组成（距开战最近的 ±15秒位置采样，距中心 ≤ 20.0）：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Marine × 24、Medivac × 1、SiegeTank × 1、SiegeTankSieged × 1
+  - &lt;大李子军团&gt; clo：Zergling × 45、Baneling × 13、Mutalisk × 10
+- 开战时全图部队组成：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Marine × 37、Medivac × 4、SiegeTank × 1、SiegeTankSieged × 1
+  - &lt;大李子军团&gt; clo：Zergling × 55、Baneling × 23、Overlord × 15、Mutalisk × 11、Queen × 5
+- &lt;九九八十一&gt; 绫袖舞霓裳：总损失 25 个单位，1400 矿 / 250 气 / 28 人口
+  - 部队：23 个单位，1350 矿 / 250 气 / 27 人口
+  - 工人：2 个单位，50 矿 / 0 气 / 1 人口
+  - 逐单位：Marine × 19，950 矿 / 0 气，击杀方：&lt;大李子军团&gt; clo；Marine × 2，100 矿 / 0 气，击杀方：&lt;九九八十一&gt; 绫袖舞霓裳；SiegeTank × 1，150 矿 / 125 气，击杀方：&lt;大李子军团&gt; clo；MULE × 1，0 矿 / 0 气，击杀方：&lt;九九八十一&gt; 绫袖舞霓裳；SiegeTankSieged × 1，150 矿 / 125 气，击杀方：&lt;大李子军团&gt; clo；SCV × 1，50 矿 / 0 气，击杀方：&lt;大李子军团&gt; clo
+- &lt;大李子军团&gt; clo：总损失 56 个单位，1975 矿 / 500 气 / 27.5 人口
+  - 部队：56 个单位，1975 矿 / 500 气 / 27.5 人口
+  - 逐单位：Overseer × 1，150 矿 / 50 气，击杀方：&lt;九九八十一&gt; 绫袖舞霓裳；Zergling × 37，925 矿 / 0 气，击杀方：&lt;九九八十一&gt; 绫袖舞霓裳；Baneling × 6，300 矿 / 150 气，击杀方：&lt;九九八十一&gt; 绫袖舞霓裳；Baneling × 12，600 矿 / 300 气，击杀方：&lt;大李子军团&gt; clo
+
+### 交战 4：08:44 - 08:44
+
+- 位置：(116.8, 137.3)
+- 附近攻击指令证据：未识别到；本条仅由死亡聚类确认。
+- 聚类半径：20.0
+- 损失资源总值（矿物 + 瓦斯）：625
+- 较少损失方：&lt;大李子军团&gt; clo
+- 开战时交战附近部队组成（距开战最近的 ±15秒位置采样，距中心 ≤ 20.0）：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Marine × 5、Medivac × 1
+  - &lt;大李子军团&gt; clo：Mutalisk × 9、Zergling × 9、Baneling × 4
+- 开战时全图部队组成：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Marine × 14、Medivac × 4
+  - &lt;大李子军团&gt; clo：Overlord × 17、Zergling × 13、Mutalisk × 9、Queen × 5、Baneling × 4
+- &lt;九九八十一&gt; 绫袖舞霓裳：总损失 7 个单位，350 矿 / 0 气 / 7 人口
+  - 工人：7 个单位，350 矿 / 0 气 / 7 人口
+  - 逐单位：SCV × 7，350 矿 / 0 气，击杀方：&lt;大李子军团&gt; clo
+- &lt;大李子军团&gt; clo：总损失 2 个单位，150 矿 / 125 气 / 2.5 人口
+  - 部队：2 个单位，150 矿 / 125 气 / 2.5 人口
+  - 逐单位：Mutalisk × 1，100 矿 / 100 气，击杀方：&lt;九九八十一&gt; 绫袖舞霓裳；Baneling × 1，50 矿 / 25 气，击杀方：&lt;大李子军团&gt; clo
+
+### 交战 5：08:44 - 08:45
+
+- 位置：(111.8, 134.3)
+- 附近攻击指令证据：未识别到；本条仅由死亡聚类确认。
+- 聚类半径：20.0
+- 损失资源总值（矿物 + 瓦斯）：500
+- 较少损失方：&lt;九九八十一&gt; 绫袖舞霓裳
+- 开战时交战附近部队组成（距开战最近的 ±15秒位置采样，距中心 ≤ 20.0）：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Marine × 5、Medivac × 1
+  - &lt;大李子军团&gt; clo：Mutalisk × 9、Zergling × 9、Baneling × 3
+- 开战时全图部队组成：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Marine × 14、Medivac × 4
+  - &lt;大李子军团&gt; clo：Overlord × 17、Zergling × 12、Mutalisk × 9、Queen × 5、Baneling × 3
+- &lt;九九八十一&gt; 绫袖舞霓裳：总损失 2 个单位，150 矿 / 0 气 / 1 人口
+  - 部队：1 个单位，50 矿 / 0 气 / 1 人口
+  - 建筑：1 个单位，100 矿 / 0 气 / 0 人口
+  - 逐单位：MissileTurret × 1，100 矿 / 0 气，击杀方：&lt;大李子军团&gt; clo；Marine × 1，50 矿 / 0 气，击杀方：&lt;大李子军团&gt; clo
+- &lt;大李子军团&gt; clo：总损失 3 个单位，200 矿 / 150 气 / 3 人口
+  - 部队：3 个单位，200 矿 / 150 气 / 3 人口
+  - 逐单位：Baneling × 2，100 矿 / 50 气，击杀方：&lt;大李子军团&gt; clo；Mutalisk × 1，100 矿 / 100 气，击杀方：&lt;九九八十一&gt; 绫袖舞霓裳
+
+### 交战 6：08:45 - 08:46
+
+- 位置：(105.5, 130.0)
+- 附近攻击指令证据：未识别到；本条仅由死亡聚类确认。
+- 聚类半径：20.0
+- 损失资源总值（矿物 + 瓦斯）：250
+- 较少损失方：&lt;九九八十一&gt; 绫袖舞霓裳
+- 开战时交战附近部队组成（距开战最近的 ±15秒位置采样，距中心 ≤ 20.0）：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Marine × 4、Medivac × 1
+  - &lt;大李子军团&gt; clo：Mutalisk × 7、Zergling × 5
+- 开战时全图部队组成：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Marine × 13、Medivac × 4
+  - &lt;大李子军团&gt; clo：Overlord × 17、Zergling × 9、Mutalisk × 7、Queen × 5
+- &lt;九九八十一&gt; 绫袖舞霓裳：总损失 1 个单位，50 矿 / 0 气 / 1 人口
+  - 部队：1 个单位，50 矿 / 0 气 / 1 人口
+  - 逐单位：Marine × 1，50 矿 / 0 气，击杀方：&lt;大李子军团&gt; clo
+- &lt;大李子军团&gt; clo：总损失 1 个单位，100 矿 / 100 气 / 2 人口
+  - 部队：1 个单位，100 矿 / 100 气 / 2 人口
+  - 逐单位：Mutalisk × 1，100 矿 / 100 气，击杀方：&lt;九九八十一&gt; 绫袖舞霓裳
+
+### 交战 7：08:48 - 08:56
+
+- 位置：(109.9, 131.0)
+- 附近攻击指令证据：未识别到；本条仅由死亡聚类确认。
+- 聚类半径：20.0
+- 损失资源总值（矿物 + 瓦斯）：400
+- 较少损失方：&lt;九九八十一&gt; 绫袖舞霓裳
+- 开战时交战附近部队组成（距开战最近的 ±15秒位置采样，距中心 ≤ 20.0）：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Marine × 1、Medivac × 1
+  - &lt;大李子军团&gt; clo：Mutalisk × 7、Zergling × 5
+- 开战时全图部队组成：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Marine × 10、Medivac × 4
+  - &lt;大李子军团&gt; clo：Overlord × 17、Mutalisk × 7、Queen × 5、Zergling × 5
+- &lt;九九八十一&gt; 绫袖舞霓裳：总损失 2 个单位，100 矿 / 0 气 / 2 人口
+  - 部队：2 个单位，100 矿 / 0 气 / 2 人口
+  - 逐单位：Marine × 2，100 矿 / 0 气，击杀方：&lt;大李子军团&gt; clo
+- &lt;大李子军团&gt; clo：总损失 5 个单位，200 矿 / 100 气 / 4 人口
+  - 部队：5 个单位，200 矿 / 100 气 / 4 人口
+  - 逐单位：Zergling × 4，100 矿 / 0 气，击杀方：&lt;九九八十一&gt; 绫袖舞霓裳；Mutalisk × 1，100 矿 / 100 气，击杀方：&lt;九九八十一&gt; 绫袖舞霓裳
+
+### 交战 8：09:30 - 09:31
+
+- 位置：(140.4, 103.6)
+- 附近攻击指令证据：未识别到；本条仅由死亡聚类确认。
+- 聚类半径：20.0
+- 损失资源总值（矿物 + 瓦斯）：850
+- 较少损失方：&lt;九九八十一&gt; 绫袖舞霓裳
+- 开战时交战附近部队组成（距开战最近的 ±15秒位置采样，距中心 ≤ 20.0）：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Marine × 21、Medivac × 1
+  - &lt;大李子军团&gt; clo：Mutalisk × 5
+- 开战时全图部队组成：
+  - &lt;九九八十一&gt; 绫袖舞霓裳：Marine × 28、Medivac × 6、WidowMine × 2、SiegeTank × 1
+  - &lt;大李子军团&gt; clo：Zergling × 39、Overlord × 17、BanelingCocoon × 12、Mutalisk × 5、Queen × 5
+- &lt;九九八十一&gt; 绫袖舞霓裳：总损失 1 个单位，50 矿 / 0 气 / 1 人口
+  - 部队：1 个单位，50 矿 / 0 气 / 1 人口
+  - 逐单位：Marine × 1，50 矿 / 0 气，击杀方：&lt;大李子军团&gt; clo
+- &lt;大李子军团&gt; clo：总损失 4 个单位，400 矿 / 400 气 / 8 人口
+  - 部队：4 个单位，400 矿 / 400 气 / 8 人口
+  - 逐单位：Mutalisk × 4，400 矿 / 400 气，击杀方：&lt;九九八十一&gt; 绫袖舞霓裳
+
+## 经济时间线
+
+> 每隔约 60 秒采样一次，最后一个时间点始终保留。收入和消耗均为开局后的累计值；消耗包含当前投入、正在投入及已损失的资源。“近似非工人人口”=已用人口-工人，只用于快速比较，不等同于精确军队人口。
+
+### &lt;九九八十一&gt; 绫袖舞霓裳（Terran）
+
+| 时间 | 工人 | 近似非工人人口 | 人口 | 人口上限 | 基地 | 扩张 | 晶体矿收入 | 晶体矿存款 | 晶体矿消耗 | 气矿收入 | 气矿存款 | 气矿消耗 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 00:00 | 8 | 0 | 8 | 13 | 1 | 1 | 0 | 50 | 0 | 0 | 0 | 0 |
+| 01:04 | 13 | 1 | 14 | 21 | 1 | 1 | 555 | 55 | 550 | 0 | 0 | 0 |
+| 02:08 | 16 | 2 | 18 | 21 | 2 | 2 | 1280 | 55 | 1275 | 104 | 54 | 50 |
+| 03:12 | 21 | 4 | 25 | 42 | 3 | 3 | 2250 | 75 | 2225 | 280 | 80 | 200 |
+| 04:17 | 28 | 12 | 40 | 42 | 3 | 3 | 3550 | 150 | 3450 | 452 | 127 | 325 |
+| 05:21 | 39 | 21 | 60 | 63 | 3 | 3 | 5405 | 205 | 5250 | 600 | 50 | 550 |
+| 06:25 | 53 | 21 | 74 | 79 | 3 | 3 | 7580 | 230 | 7400 | 868 | 218 | 650 |
+| 07:30 | 68 | 36 | 104 | 119 | 3 | 3 | 10635 | 160 | 10525 | 1476 | 51 | 1425 |
+| 08:34 | 68 | 63 | 131 | 151 | 4 | 4 | 13300 | 450 | 12900 | 1948 | 348 | 1600 |
+| 09:38 | 68 | 65 | 133 | 188 | 4 | 4 | 16320 | 470 | 15900 | 2749 | 549 | 2200 |
+| 09:38 | 68 | 65 | 133 | 188 | 4 | 4 | 16325 | 475 | 15900 | 2749 | 549 | 2200 |
+#### 资源与人口提醒
+
+- `08:34` 余气 348；累计矿物使用率约 96.6%，瓦斯使用率约 82.1%。
+- `09:38` 余气 549；累计矿物使用率约 97.1%，瓦斯使用率约 80.0%。
+- `09:38` 余气 549；累计矿物使用率约 97.1%，瓦斯使用率约 80.0%。
+
+
+### &lt;大李子军团&gt; clo（异虫）
+
+| 时间 | 工人 | 近似非工人人口 | 人口 | 人口上限 | 基地 | 扩张 | 晶体矿收入 | 晶体矿存款 | 晶体矿消耗 | 气矿收入 | 气矿存款 | 气矿消耗 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 00:00 | 8 | 0 | 8 | 12 | 1 | 1 | 0 | 50 | 0 | 0 | 0 | 0 |
+| 01:04 | 15 | 1 | 16 | 20 | 1 | 1 | 615 | 165 | 500 | 0 | 0 | 0 |
+| 02:08 | 16 | 4 | 20 | 20 | 2 | 2 | 1520 | 20 | 1550 | 0 | 0 | 0 |
+| 03:12 | 22 | 8 | 30 | 32 | 3 | 3 | 2500 | 75 | 2475 | 96 | 96 | 0 |
+| 04:17 | 36 | 12 | 48 | 52 | 3 | 3 | 3750 | 57 | 3743 | 88 | 88 | 0 |
+| 05:21 | 49 | 18 | 67 | 68 | 3 | 3 | 5555 | 237 | 5368 | 264 | 164 | 100 |
+| 06:25 | 63 | 21.5 | 84.5 | 92 | 4 | 4 | 8300 | 157 | 8193 | 608 | 208 | 400 |
+| 07:30 | 73 | 48.5 | 121.5 | 136 | 4 | 4 | 11050 | 82 | 11018 | 1532 | 132 | 1400 |
+| 08:34 | 70 | 73.5 | 143.5 | 144 | 4 | 4 | 14125 | 682 | 13493 | 2380 | 205 | 2175 |
+| 09:38 | 87 | 41.5 | 128.5 | 160 | 6 | 6 | 16215 | 122 | 16143 | 3111 | 411 | 2700 |
+| 09:38 | 87 | 41.5 | 128.5 | 160 | 6 | 6 | 16220 | 127 | 16143 | 3115 | 415 | 2700 |
+#### 资源与人口提醒
+
+- `08:34` 余矿 682；累计矿物使用率约 95.2%，瓦斯使用率约 91.4%。
+- `09:38` 余气 411；累计矿物使用率约 99.2%，瓦斯使用率约 86.8%。
+- `09:38` 余气 415；累计矿物使用率约 99.2%，瓦斯使用率约 86.7%。
+- `02:08` 人口达到 20/20，该采样点存在卡人口风险。
+
+
+## 数据覆盖说明
+
+- 建造与生产序列来自玩家指令；实际生产、完成与技能事件来自 Tracker，可用于识别指令映射遗漏和幻象/召唤单位。
+- 完整玩家指令流保留全部 SCmdEvent；Move、Attack、基础目标、生产、科技和无目标指令均不再过滤。SCmdUpdateTargetPoint/Unit 仅是瞄准过程更新，因此只统计数量。
+- 选中与编队由 SelectionDelta 和 ControlGroupUpdate 重建；每条指令附带当时的选中单位 Tag，并在有 Tracker 近15秒位置样本时估算执行部队质心。
+- 镜头轨迹来自 CameraUpdate，表示玩家关注区域而非视野；报告按30秒窗口完整覆盖全局镜头活动。
+- 估算视野每15秒采样一次：优先使用 Tracker/静态建筑位置，其次使用插值和近期已知位置，最后才使用指令轨迹；未知位置不会强行纳入覆盖率。热力图表示估算可见频率，不是客户端真实战争迷雾。
+- 交战损失已列出具体单位、击杀方和资源价值；幻象不计资源与人口损失，MULE等免费临时单位按资料表记为0。
+- 交战附近编制使用距首个死亡最近的前后15秒位置采样估算；攻击指令可提供开火前奏证据，但纯文件解析没有逐帧血量，不能保证捕获零死亡交火。全图编制是首个死亡时仍存活的单位快照。
+- 余矿≥500、余气≥300和人口封顶会在经济时间线下自动提示；累计资源使用率用于辅助判断资源转化效率。
+- Replay 文件不直接保存逐帧战争迷雾；报告提供对敌方单位的目标指令、技能目标、镜头和位置采样作为侦查证据，但不声称是精确视野覆盖图。精确可见性需要使用匹配版本的 SC2 客户端 Replay API 重放。
+- 玩家主观意图、未形成游戏事件的普通鼠标移动，以及没有 Tracker 位置样本的单位连续轨迹不能从 Replay 文件可靠恢复。
